@@ -30,6 +30,7 @@ last_name | string | Contact last name
 email | string | Contact email
 institute | string | Contact institute
 department | string | Contact department
+adr_type | string | "INV" for invoice address, "
 address_line1 | string | Address line 1
 pincode | string | Address postal code
 city | string | Address city
