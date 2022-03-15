@@ -4,6 +4,17 @@ The **customer_data** object is used in several interfaces to transfer "legacy" 
     customer_data = {
         "customer_name": "Kunde",
         "customer_id": "123456",
+        "tax_id": "CHE-123.456.789",
+        "person_id": "654321",
+        "first_name": "Peter",
+        "last_name": "Mustermann",
+        "email": "info@example.com",
+        "institute": "Adv. Sciences",
+        "department": "Operations",
+        "address_line1": "Bahnhofstrasse 12",
+        "pincode": "8400",
+        "city": "Winterthur",
+        "country": "ch"
     }
 
 # Attributes
