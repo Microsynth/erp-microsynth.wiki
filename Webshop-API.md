@@ -2,61 +2,81 @@
 ## Request Quote 
 request_quote() POST
 ### Parameters 
-```{customer: "K-1234", 
+```
+{customer: "K-1234", 
 oligos: [{name: "oligo1", "oligo_web_id": "84554", items: [{'item_code: "0010", qty: 19}, {item_code: "0207", qty: 1}] }], 
 items: [{'item_code: "1102", qty: 1}],
 customer_request: "Scale 0.5 um",
 contact: <pers_id>,
 delivery_address: <pers_id>,
 invoice_address: <pers_id>
-}```
+}
+```
 
 ### Response
-`{message: {success: true, details: "OK", reference: "QTN-00012"} }`
+```
+{message: {success: true, details: "OK", reference: "QTN-00012"} }
+```
 
 ## Get Quotes
 get_quotations() GET
 ### Parameters
-`{customer: "K-1234"}`
+```
+{customer: "K-1234"}
+```
 ### Response
-`{`
-`message: quotations: [{reference: "QTN-00012", net_amount: 12'000, currency: "CHF", date: "2022-04-05", customer_request: "Scale 0.5 um"}]`
-`}`
+```
+{
+message: quotations: [{reference: "QTN-00012", net_amount: 12'000, currency: "CHF", date: "2022-04-05", customer_request: "Scale 0.5 um"}]
+}
+```
 
 ## Get Quote details
 get_quotation_detail() GET
 ### Parameters
-`{reference: "QTN-00012", customer: "K-1234"}`
+```
+{reference: "QTN-00012", customer: "K-1234"}
+```
 ### Response
-`{ `
-`customer: "K-1234", `
-`oligos: [{name: "oligo1", "oligo_web_id": "84554", items: [{'item_code: "0010", qty: 19}, {item_code: "0207", qty: 1}] }], `
-`items: [{'item_code: "1102", qty: 1}],`
-`customer_request: "Scale 0.5 um",`
-`contact: <pers_id>,`
-`delivery_address: <pers_id>`
-`invoice_address: <pers_id>`
-`}`
+```
+{ 
+customer: "K-1234", 
+oligos: [{name: "oligo1", "oligo_web_id": "84554", items: [{'item_code: "0010", qty: 19}, {item_code: "0207", qty: 1}] }], 
+items: [{'item_code: "1102", qty: 1}],
+customer_request: "Scale 0.5 um",
+contact: <pers_id>,
+delivery_address: <pers_id>,
+invoice_address: <pers_id>
+}
+```
 
 ## Get Item Prices
 get_item_prices() GET
 ### Parameters
+```
 {customer: "K-1234", items: [{item_code: "0010", qty: 100}, {item_code: "0207", qty: 5}]}
+```
 ### Response
-`{`
-`message: item_prices: [{item_code: "0010", qty: 100, rate: 0.35}, {item_code: "0207", qty: 5, rate: 20}]`
-`}`
+```
+{
+message: item_prices: [{item_code: "0010", qty: 100, rate: 0.35}, {item_code: "0207", qty: 5, rate: 20}]
+}
+```
 
 ## Place Order
 place_order() POST
 ### Parameters
-`{customer: "K-1234", `
-`oligos: [{name: "oligo1", "oligo_web_id": "84554", items: [{'item_code: "0010", qty: 19}, {item_code: "0207", qty: 1}] }], `
-`items: [{'item_code: "1102", qty: 1}],`
-`customer_request: "please fast",`
-`contact: <pers_id>,`
-`delivery_address: <pers_id>`
-`invoice_address: <pers_id>`
-`}`
+```
+{customer: "K-1234", 
+oligos: [{name: "oligo1", "oligo_web_id": "84554", items: [{'item_code: "0010", qty: 19}, {item_code: "0207", qty: 1}] }], 
+items: [{'item_code: "1102", qty: 1}],
+customer_request: "please fast",
+contact: <pers_id>,
+delivery_address: <pers_id>,
+invoice_address: <pers_id>
+}
+```
 ### Response
-`{message: {success: true, details: "OK", reference: "OC-00012"} }`
+```
+{message: {success: true, details: "OK", reference: "OC-00012"} }
+```
