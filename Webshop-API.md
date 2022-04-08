@@ -165,5 +165,11 @@ invoice_address: <pers_id>
 ```
 ### Response
 ```
-{message: {success: true, details: "OK", reference: "OC-00012"} }
+{
+    "message": {
+        "success": true,
+        "details": "OK",
+        "reference": "OC-00012"
+    }
+}
 ```
