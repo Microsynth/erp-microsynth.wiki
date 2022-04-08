@@ -116,12 +116,37 @@ get_quotation_detail() GET
 get_item_prices() GET
 ### Parameters
 ```
-{customer: "K-1234", items: [{item_code: "0010", qty: 100}, {item_code: "0207", qty: 5}]}
+{
+    "customer": "K-1234",
+    "items": [
+        {
+            "item_code": "0010",
+            "qty": 100
+        },
+        {
+            "item_code": "0207",
+            "qty": 5
+        }
+    ]
+}
 ```
 ### Response
 ```
 {
-message: item_prices: [{item_code: "0010", qty: 100, rate: 0.35}, {item_code: "0207", qty: 5, rate: 20}]
+    "message": {
+        "item_prices": [
+            {
+                "item_code": "0010",
+                "qty": 100,
+                "rate": 0.35
+            },
+            {
+                "item_code": "0207",
+                "qty": 5,
+                "rate": 20
+            }
+        ]
+    }
 }
 ```
 
