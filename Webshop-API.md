@@ -39,11 +39,13 @@ request_quote() POST
 {
     "message": {
         "success": true,
-        "details": "OK",
+        "message": "OK",
         "reference": "QTN-00012"
     }
 }
 ```
+
+Note: _message.message_ will contain a human-readable output; can be _null_ in success cases
 
 ## Get Quotes
 get_quotations() GET
@@ -189,7 +191,7 @@ place_order() POST
 {
     "message": {
         "success": true,
-        "details": "OK",
+        "message": "OK",
         "reference": "OC-00012"
     }
 }
