@@ -2,6 +2,11 @@
 ## General format
 ### Request
 ```
+{
+    "client": "webshop",
+    "key": "********",
+    "myProperty": "myValue"
+}
 ```
 ### Response
 ```
