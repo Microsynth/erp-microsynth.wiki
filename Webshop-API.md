@@ -76,6 +76,8 @@ get_quotations() GET
 ### Parameters
 ```
 {
+    "client": "webshop",
+    "key": "********",
     "customer": "K-1234"
 }
 ```
@@ -103,6 +105,8 @@ get_quotation_detail() GET
 ### Parameters
 ```
 {
+    "client": "webshop",
+    "key": "********",
     "reference": "QTN-00012",
     "customer": "K-1234"
 }
@@ -149,6 +153,8 @@ get_item_prices() GET
 ### Parameters
 ```
 {
+    "client": "webshop",
+    "key": "********",
     "customer": "K-1234",
     "items": [
         {
@@ -189,6 +195,8 @@ place_order() POST
 ### Parameters
 ```
 {
+    "client": "webshop",
+    "key": "********",
     "customer": "K-1234",
     "oligos": [
         {
