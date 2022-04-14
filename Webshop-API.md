@@ -1,4 +1,18 @@
 # API Draft 
+## General format
+### Request
+```
+```
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "human-readable output; can be null in success cases",
+        "myProperty": "myValue"
+    }
+}
+
 ## Request Quote 
 request_quote() POST
 ### Parameters 
