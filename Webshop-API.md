@@ -156,6 +156,8 @@ get_item_prices() GET
 ```
 {
     "message": {
+        "success": true,
+        "message": "OK",
         "item_prices": [
             {
                 "item_code": "0010",
