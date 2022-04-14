@@ -73,6 +73,8 @@ get_quotations() GET
 ```
 {
     "message": {
+        "success": true,
+        "message": "OK",
         "quotations": [
             {
                 "reference": "QTN-00012",
@@ -98,33 +100,37 @@ get_quotation_detail() GET
 ### Response
 ```
 {
-    "customer": "K-1234",
-    "oligos": [
-        {
-            "name": "oligo1",
-            "oligo_web_id": "84554",
-            "items": [
-                {
-                    "item_code": "0010",
-                    "qty": 19
-                },
-                {
-                    "item_code": "0207",
-                    "qty": 1
-                }
-            ]
-        }
-    ],
-    "items": [
-        {
-            "item_code": "1102",
-            "qty": 1
-        }
-    ],
-    "customer_request": "Scale 0.5 um",
-    "contact": "<pers_id>",
-    "delivery_address": "<pers_id>",
-    "invoice_address": "<pers_id>"
+    "message": {
+        "success": true,
+        "message": "OK",
+        "customer": "K-1234",
+        "oligos": [
+            {
+                "name": "oligo1",
+                "oligo_web_id": "84554",
+                "items": [
+                    {
+                        "item_code": "0010",
+                        "qty": 19
+                    },
+                    {
+                        "item_code": "0207",
+                        "qty": 1
+                    }
+                ]
+            }
+        ],
+        "items": [
+            {
+                "item_code": "1102",
+                "qty": 1
+            }
+        ],
+        "customer_request": "Scale 0.5 um",
+        "contact": "<pers_id>",
+        "delivery_address": "<pers_id>",
+        "invoice_address": "<pers_id>"
+    }
 }
 ```
 
