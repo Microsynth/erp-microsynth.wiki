@@ -13,6 +13,9 @@
     }
 }
 ```
+
+Note: _message.message_ will contain a human-readable output; can be _null_ in success cases
+
 ## Request Quote 
 request_quote() POST
 ### Parameters 
@@ -58,8 +61,6 @@ request_quote() POST
     }
 }
 ```
-
-Note: _message.message_ will contain a human-readable output; can be _null_ in success cases
 
 ## Get Quotes
 get_quotations() GET
