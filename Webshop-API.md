@@ -107,8 +107,7 @@ get_quotation_detail() GET
 {
     "client": "webshop",
     "key": "********",
-    "reference": "QTN-00012",
-    "customer": "K-1234"
+    "reference": "QTN-00012"
 }
 ```
 ### Response
