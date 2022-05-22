@@ -116,12 +116,13 @@ get_quotation_detail() GET
     "message": {
         "success": true,
         "message": "OK",
-        "customer": "K-1234",
-        "oligos": [
-            {
-                "name": "oligo1",
-                "oligo_web_id": "84554",
-                "items": [
+        "quotation": {
+            "customer": "K-1234",
+            "oligos": [
+                {
+                    "name": "oligo1",
+                    "oligo_web_id": "84554",
+                    "items": [
                     {
                         "item_code": "0010",
                         "qty": 19
