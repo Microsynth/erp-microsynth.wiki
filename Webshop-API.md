@@ -156,16 +156,18 @@ get_item_prices() GET
     "client": "webshop",
     "key": "********",
     "customer": "K-1234",
-    "items": [
-        {
-            "item_code": "0010",
-            "qty": 100
-        },
-        {
-            "item_code": "0207",
-            "qty": 5
-        }
-    ]
+    "content": {
+        "items": [
+            {
+                "item_code": "0010",
+                "qty": 100
+            },
+            {
+                "item_code": "0207",
+                "qty": 5
+            }
+        ]
+    }
 }
 ```
 ### Response
@@ -198,28 +200,30 @@ place_order() POST
     "client": "webshop",
     "key": "********",
     "customer": "K-1234",
-    "oligos": [
-        {
-            "name": "oligo1",
-            "oligo_web_id": "84554",
-            "items": [
-                {
-                    "item_code": "0010",
-                    "qty": 19
-                },
-                {
-                    "item_code": "0207",
-                    "qty": 1
-                }
-            ]
-        }
-    ],
-    "items": [
-        {
-            "item_code": "1102",
-            "qty": 1
-        }
-    ],
+    "content" {
+        "oligos": [
+            {
+                "name": "oligo1",
+                "oligo_web_id": "84554",
+                "items": [
+                    {
+                        "item_code": "0010",
+                        "qty": 19
+                    },
+                    {
+                        "item_code": "0207",
+                        "qty": 1
+                    }
+                ]
+            }
+        ],
+        "items": [
+            {
+                "item_code": "1102",
+                "qty": 1
+            }
+        ]
+    },
     "customer_request": "please fast",
     "contact": "<pers_id>",
     "delivery_address": "<pers_id>",
