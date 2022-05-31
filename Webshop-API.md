@@ -28,8 +28,12 @@ request_quote() POST
 {
     "client": "webshop",
     "key": "********",
-    "customer": "K-1234",
     "content": {
+        "customer": "K-1234",
+        "customer_request": "Scale 0.5 um",
+        "contact": "<pers_id>",
+        "delivery_address": "<pers_id>",
+        "invoice_address": "<pers_id>",
         "oligos": [
             {
                 "name": "oligo1",
@@ -52,11 +56,7 @@ request_quote() POST
                 "qty": 1
             }
         ],
-    },
-    "customer_request": "Scale 0.5 um",
-    "contact": "<pers_id>",
-    "delivery_address": "<pers_id>",
-    "invoice_address": "<pers_id>"
+    }
 }
 ```
 
@@ -155,8 +155,9 @@ get_item_prices() GET
 {
     "client": "webshop",
     "key": "********",
-    "customer": "K-1234",
     "content": {
+        "customer": "K-1234",
+        "currency": "CHF",
         "items": [
             {
                 "item_code": "0010",
@@ -199,8 +200,12 @@ place_order() POST
 {
     "client": "webshop",
     "key": "********",
-    "customer": "K-1234",
     "content" {
+        "customer": "K-1234",
+        "customer_request": "please fast",
+        "contact": "<pers_id>",
+        "delivery_address": "<pers_id>",
+        "invoice_address": "<pers_id>",
         "oligos": [
             {
                 "name": "oligo1",
@@ -223,11 +228,7 @@ place_order() POST
                 "qty": 1
             }
         ]
-    },
-    "customer_request": "please fast",
-    "contact": "<pers_id>",
-    "delivery_address": "<pers_id>",
-    "invoice_address": "<pers_id>"
+    }
 }
 ```
 ### Response
