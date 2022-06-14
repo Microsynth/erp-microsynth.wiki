@@ -21,6 +21,41 @@
 
 Note: _message.message_ will contain a human-readable output; can be _null_ in success cases
 
+## Create/update customer
+microsynth.microsynth.webshop.create_update_customer POST
+### Parameters 
+```
+{
+    "client": "webshop",
+    "key": "********",
+    "customer_data": {
+        "customer_name": "Kunde",
+        "customer_id": "123456",
+        "tax_id": "CHE-123.456.789",
+        "person_id": "654321",
+        "first_name": "Peter",
+        "last_name": "Mustermann",
+        "email": "info@example.com",
+        "institute": "Adv. Sciences",
+        "department": "Operations",
+        "address_line1": "Bahnhofstrasse 12",
+        "pincode": "8400",
+        "city": "Winterthur",
+        "country": "ch"
+    }
+}
+```
+
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK"
+    }
+}
+```
+
 ## Request Quote 
 request_quote() POST
 ### Parameters 
