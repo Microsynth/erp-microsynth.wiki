@@ -273,6 +273,8 @@ place_order() POST
         "contact": "<pers_id>",
         "delivery_address": "<pers_id>",
         "invoice_address": "<pers_id>",
+        "is_punchout": 0,
+        "web_order_id": "12345",
         "oligos": [
             {
                 "name": "oligo1",
