@@ -56,8 +56,8 @@ microsynth.microsynth.webshop.create_update_customer POST
 }
 ```
 
-## Create/update customer
-microsynth.microsynth.webshop.get_user-details GET
+## Get user details
+microsynth.microsynth.webshop.get_user_details GET
 ### Parameters 
 ```
 {
