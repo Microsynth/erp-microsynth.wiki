@@ -275,6 +275,7 @@ place_order() POST
         "invoice_address": "<pers_id>",
         "is_punchout": 0,
         "web_order_id": "12345",
+        "po_no": "OrderRequest_1234",
         "oligos": [
             {
                 "name": "oligo1",
