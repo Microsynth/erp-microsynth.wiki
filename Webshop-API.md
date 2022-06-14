@@ -56,6 +56,38 @@ microsynth.microsynth.webshop.create_update_customer POST
 }
 ```
 
+## Create/update customer
+microsynth.microsynth.webshop.get_user-details GET
+### Parameters 
+```
+{
+    "client": "webshop",
+    "key": "********",
+    "person_id": "
+}
+```
+
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "details": {
+            "contact": {
+                (...)
+            },
+            "customer": {
+                (...)
+            },
+            "addresses": {
+                (...)
+            }
+        }
+    }
+}
+```
+
 ## Request Quote 
 request_quote() POST
 ### Parameters 
