@@ -88,6 +88,32 @@ microsynth.microsynth.webshop.get_user_details GET
 }
 ```
 
+## Check if address exists
+microsynth.microsynth.webshop.address exists GET
+### Parameters 
+```
+{
+    "client": "webshop",
+    "key": "********",
+    "address": {
+        "address_line1": "Bahnhofstrasse 15",
+        "pincode": "8400",
+        "city": "Winterthur"
+    }
+}
+```
+
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "address": "912345"
+    }
+}
+```
+
 ## Request Quote 
 request_quote() POST
 ### Parameters 
