@@ -80,9 +80,9 @@ microsynth.microsynth.webshop.get_user_details GET
             "customer": {
                 (...)
             },
-            "addresses": {
+            "addresses": [{
                 (...)
-            }
+            }]
         }
     }
 }
