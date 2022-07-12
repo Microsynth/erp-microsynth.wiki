@@ -63,7 +63,7 @@ microsynth.microsynth.webshop.get_user_details GET
 {
     "client": "webshop",
     "key": "********",
-    "person_id": "
+    "person_id": "<person_id>"
 }
 ```
 
