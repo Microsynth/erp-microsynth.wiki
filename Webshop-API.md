@@ -328,6 +328,7 @@ get_shipping_items() GET
         "tax_rate": 7.7
     }
 }
+```
 
 ## Place Order
 place_order() POST
