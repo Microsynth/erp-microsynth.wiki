@@ -290,6 +290,45 @@ get_item_prices() GET
 }
 ```
 
+## Get Shipping Items
+get_shipping_items() GET
+### Parameters
+```
+{
+    "client": "webshop",
+    "key": "********",
+    "content": {
+        "customer": "K-1234",
+    }
+}
+```
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "currency": "CHF",
+        "item_prices": [
+            {
+                "item_code": "1101",
+                "qty": 1,
+                "rate": 3.50,
+                "description": "Swiss Post A PLUS (with Tracking)",
+                "free_shipping_threshold": 13
+            },
+            {
+                "item_code": "1102",
+                "qty": 1,
+                "rate": 17,
+                "description": "Swiss Post Moon Express (with Tracking)",
+                "free_shipping_threshold": 42
+            }
+        ],
+        "tax_rate": 7.7
+    }
+}
+
 ## Place Order
 place_order() POST
 ### Parameters
