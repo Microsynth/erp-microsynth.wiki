@@ -30,3 +30,79 @@ change_oligo_status() POST
     }
 }
 ```
+
+
+## Count orders for packaging
+count_orders_for_packaging() GET
+### Parameters
+```
+{
+    "client": "oligo-production",
+    "key": "********",
+    "destination": "Abroad"
+}
+```
+
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "order_count": 42
+    }
+}
+```
+
+## Get order for packaging
+get_order_for_packaging() GET
+### Parameters
+```
+{
+    "client": "oligo-production",
+    "key": "********",
+    "destination": "Abroad"
+}
+```
+
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "orders": [
+            {
+                "web_order_id": 358762
+            }
+        ]
+    }
+}
+```
+
+## Get orders for packaging
+```
+{
+    "client": "oligo-production",
+    "key": "********",
+    "destination": "Abroad"
+}
+```
+
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "orders": [
+            {
+                "web_order_id": 358762
+            },
+            {
+                "web_order_id": 358763
+            }
+        ]
+    }
+}
+```
