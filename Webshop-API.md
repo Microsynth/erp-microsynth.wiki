@@ -281,7 +281,8 @@ get_item_prices() GET
                 "qty": 5,
                 "rate": 20
             }
-        ]
+        ],
+        "tax_rate": 7.7
     }
 }
 ```
