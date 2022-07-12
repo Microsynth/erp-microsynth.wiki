@@ -1,6 +1,6 @@
 # API Draft 
-## Change Oligo Status 
-change_oligo_status() POST
+## Oligo Status Changed
+oligo_status_changed() POST
 ### Parameters 
 ```
 {
