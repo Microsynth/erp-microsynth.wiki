@@ -89,7 +89,7 @@ microsynth.microsynth.webshop.get_user_details GET
 ```
 
 ## Check if address exists
-microsynth.microsynth.webshop.address exists GET
+microsynth.microsynth.webshop.address_exists GET
 ### Parameters 
 ```
 {
@@ -115,7 +115,7 @@ microsynth.microsynth.webshop.address exists GET
 ```
 
 ## Request Quote 
-request_quote() POST
+microsynth.microsynth.webshop.request_quote() POST
 ### Parameters 
 ```
 {
@@ -165,7 +165,7 @@ request_quote() POST
 ```
 
 ## Get Quotes
-get_quotations() GET
+microsynth.microsynth.webshop.get_quotations() GET
 ### Parameters
 ```
 {
@@ -194,7 +194,7 @@ get_quotations() GET
 ```
 
 ## Get Quote details
-get_quotation_detail() GET
+microsynth.microsynth.webshop.get_quotation_detail() GET
 ### Parameters
 ```
 {
@@ -242,7 +242,7 @@ get_quotation_detail() GET
 ```
 
 ## Get Item Prices
-get_item_prices() GET
+microsynth.microsynth.webshop.get_item_prices() GET
 ### Parameters
 ```
 {
@@ -291,7 +291,7 @@ get_item_prices() GET
 ```
 
 ## Get Shipping Items
-get_shipping_items() GET
+microsynth.microsynth.webshop.get_shipping_items() GET
 ### Parameters
 ```
 {
@@ -331,7 +331,7 @@ get_shipping_items() GET
 ```
 
 ## Place Order
-place_order() POST
+microsynth.microsynth.webshop.place_order() POST
 ### Parameters
 ```
 {
