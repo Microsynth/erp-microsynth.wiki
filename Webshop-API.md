@@ -264,6 +264,7 @@ get_item_prices() GET
     }
 }
 ```
+
 ### Response
 ```
 {
@@ -274,12 +275,14 @@ get_item_prices() GET
             {
                 "item_code": "0010",
                 "qty": 100,
-                "rate": 0.35
+                "rate": 0.35,
+                "description": "DNA Nucleotide, Genomics Scale"
             },
             {
                 "item_code": "0207",
                 "qty": 5,
-                "rate": 20
+                "rate": 20,
+                "description": "RP-HPLC Purification, 0.04/0.2 µmol Scale"
             }
         ],
         "tax_rate": 7.7
