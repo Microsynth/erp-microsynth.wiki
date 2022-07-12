@@ -111,3 +111,24 @@ get_orders_for_packaging() GET
     }
 }
 ```
+
+## Oligo Order packaged
+oligo_order_packaged() POST
+### Parameters 
+```
+{
+    "client": "oligo-production",
+    "key": "********",
+    "delivery_note": "DN-01234"
+}
+```
+
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK"
+    }
+}
+```
