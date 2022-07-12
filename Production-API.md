@@ -73,7 +73,8 @@ get_next_order_for_packaging() GET
         "message": "OK",
         "orders": [
             {
-                "web_order_id": 358762
+                "web_order_id": 358762,
+                "delivery_note": "DN-01234"
             }
         ]
     }
@@ -99,10 +100,12 @@ get_orders_for_packaging() GET
         "message": "OK",
         "orders": [
             {
-                "web_order_id": 358762
+                "web_order_id": 358762,
+                "delivery_note": "DN-01234"
             },
             {
-                "web_order_id": 358763
+                "web_order_id": 358763,
+                "delivery_note": "DN-01234"
             }
         ]
     }
