@@ -362,6 +362,22 @@ place_order() POST
                 ]
             }
         ],
+        "reactions": [
+            {
+                "name": "sample1",
+                "reaction_web_id": "84554",
+                "items": [
+                    {
+                        "item_code": "0010",
+                        "qty": 1
+                    },
+                    {
+                        "item_code": "0207",
+                        "qty": 1
+                    }
+                ]
+            }
+        ],
         "items": [
             {
                 "item_code": "1102",
