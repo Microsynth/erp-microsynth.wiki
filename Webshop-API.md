@@ -250,7 +250,6 @@ get_item_prices() GET
     "key": "********",
     "content": {
         "customer": "K-1234",
-        "currency": "CHF",
         "items": [
             {
                 "item_code": "0010",
