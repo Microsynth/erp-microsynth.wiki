@@ -54,8 +54,8 @@ count_orders_for_packaging() GET
 }
 ```
 
-## Get order for packaging
-get_order_for_packaging() GET
+## Get next order for packaging
+get_next_order_for_packaging() GET
 ### Parameters
 ```
 {
@@ -81,6 +81,8 @@ get_order_for_packaging() GET
 ```
 
 ## Get orders for packaging
+get_orders_for_packaging() GET
+### Parameters
 ```
 {
     "client": "oligo-production",
