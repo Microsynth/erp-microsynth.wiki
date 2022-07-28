@@ -53,3 +53,5 @@ punchout_buyer (or punchout_shop_id) | string | Customer punchout buyer | -
 punchout_identifier | string | Customer punchout identifier | -
 newsletter_registration_state | string | Registration state (registered, unregistered, pending, bounced) | -
 newsletter_registration_date | datetime (YYYY-MM-DD hh:mm) | newsletter registration date | -
+invoice_email | string | Customer invoice email | -
+default_company | string | Customer default company (e.g. BAL, GOE) | -
