@@ -397,3 +397,68 @@ microsynth.microsynth.webshop.place_order() POST
     }
 }
 ```
+
+## Update punchout details
+microsynth.microsynth.webshop.update_punchout_details() POST
+### Request
+```
+{
+    "client": "webshop",
+    "key": "********",
+    "person_id": <person_id>,
+    "punchout_buyer": <punchout_buyer>,
+    "punchout_identifier": <punchout_identifier>
+}
+```
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": null
+    }
+}
+```
+
+## Update newsletter state
+microsynth.microsynth.webshop.update_newsletter_state() POST
+### Request
+```
+{
+    "client": "webshop",
+    "key": "********",
+    "person_id": <person_id>,
+    "newsletter_state": "registered"
+}
+```
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": null
+    }
+}
+```
+
+## Update GPS data
+microsynth.microsynth.webshop.update_address_gps() POST
+### Request
+```
+{
+    "client": "webshop",
+    "key": "********",
+    "person_id": <person_id>,
+    "gps_lat": 47.4991723,
+    "gps_long": 8.7291498
+}
+```
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": null
+    }
+}
+```
