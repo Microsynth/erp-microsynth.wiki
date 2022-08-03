@@ -103,14 +103,21 @@ microsynth.microsynth.webshop.address_exists GET
 }
 ```
 
+address_line2 is an optional parameter
+
 ### Response
 ```
 {
-    "message": {
-        "success": true,
-        "message": "OK",
-        "address": "912345"
-    }
+	"message": {
+		"success": true,
+		"message": "OK",
+		"addresses": [
+			{
+				"person_id": "654321",
+				"customer_id": "123456"
+			}
+		]
+	}
 }
 ```
 
