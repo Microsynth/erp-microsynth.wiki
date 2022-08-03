@@ -51,6 +51,7 @@ sales_manager | string | sales manager, by user_name | -
 receive_updates_per_email | string | "Mailing" > unsubscribed = 0 | -
 punchout_buyer (or punchout_shop_id) | string | Customer punchout buyer | -
 punchout_identifier | string | Customer punchout identifier | -
+customer_address_id | string | Customer-specific address ID (on address) |-
 newsletter_registration_state | string | Registration state (registered, unregistered, pending, bounced) | -
 newsletter_registration_date | datetime (YYYY-MM-DD hh:mm) | newsletter registration date | -
 invoice_email | string | Customer invoice email | -
