@@ -300,13 +300,12 @@ microsynth.microsynth.webshop.get_item_prices() GET
 ## Get Shipping Items
 microsynth.microsynth.webshop.get_shipping_items() GET
 ### Parameters
+Note_ optional either **customer_id** or **country** possible
 ```
 {
     "client": "webshop",
     "key": "********",
-    "content": {
-        "customer": "K-1234",
-    }
+    "customer_id": "K-1234",
 }
 ```
 ### Response
@@ -315,24 +314,23 @@ microsynth.microsynth.webshop.get_shipping_items() GET
     "message": {
         "success": true,
         "message": "OK",
-        "currency": "CHF",
-        "item_prices": [
+        "currency": "EUR",
+        "shipping_items": [
             {
-                "item_code": "1101",
-                "qty": 1,
-                "rate": 3.50,
-                "description": "Swiss Post A PLUS (with Tracking)",
-                "free_shipping_threshold": 13
+                "item": "1007",
+                "item_name": "DHL ",
+                "qty": 1.0,
+                "rate": 10.0,
+                "threshold": 100.0
             },
             {
-                "item_code": "1102",
-                "qty": 1,
-                "rate": 17,
-                "description": "Swiss Post Moon Express (with Tracking)",
-                "free_shipping_threshold": 42
+                "item": "1002",
+                "item_name": "Express Delivery",
+                "qty": 1.0,
+                "rate": 15.0,
+                "threshold": 50.0
             }
-        ],
-        "tax_rate": 7.7
+        ]
     }
 }
 ```
