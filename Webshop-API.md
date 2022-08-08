@@ -467,3 +467,29 @@ microsynth.microsynth.webshop.update_address_gps() POST
     }
 }
 ```
+
+## Get companies
+microsynth.microsynth.webshop.get_companies() GET
+### Request
+```
+{
+    "client": "webshop",
+    "key": "********"
+}
+```
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "companies": [
+            {
+                "name": "libracore DEVELOP",
+                "abbr": "LD",
+                "country": "Schweiz"
+            }
+        ]
+    }
+}
+```
