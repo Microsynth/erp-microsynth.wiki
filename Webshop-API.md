@@ -88,6 +88,35 @@ microsynth.microsynth.webshop.get_user_details GET
 }
 ```
 
+## Get customer details
+microsynth.microsynth.webshop.get_customer_details GET
+### Parameters 
+```
+{
+    "client": "webshop",
+    "key": "********",
+    "customer_id": "<customer_id>"
+}
+```
+
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "details": {
+            "customer": {
+                (...)
+            },
+            "addresses": [{
+                (...)
+            }]
+        }
+    }
+}
+```
+
 ## Check if address exists
 microsynth.microsynth.webshop.address_exists GET
 ### Parameters 
