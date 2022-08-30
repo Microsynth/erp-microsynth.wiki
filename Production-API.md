@@ -10,10 +10,12 @@ oligo_status_changed() POST
         "oligos": [
             {
                 "oligo_web_id": "84554",
+                "production_id": "4567763.2",
                 "status": "Completed"
             },
             {
                 "oligo_web_id": "84555",
+                "production_id": "4567764",
                 "status": "Canceled"
             }
         ]
