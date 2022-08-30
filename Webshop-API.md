@@ -371,7 +371,7 @@ microsynth.microsynth.webshop.place_order() POST
 {
     "client": "webshop",
     "key": "********",
-    "content" {
+    "content": {
         "customer": "K-1234",
         "customer_request": "please fast",
         "contact": "<pers_id>",
