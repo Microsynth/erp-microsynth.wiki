@@ -36,12 +36,14 @@ oligo_status_changed() POST
 
 ## Count orders for packaging
 count_orders_for_packaging() GET
+destination codes are "CH", "EU", "ROW" (see Country:Export Code)
+
 ### Parameters
 ```
 {
     "client": "oligo-production",
     "key": "********",
-    "destination": "Abroad"
+    "destination": "EU"
 }
 ```
 
@@ -63,7 +65,7 @@ get_next_order_for_packaging() GET
 {
     "client": "oligo-production",
     "key": "********",
-    "destination": "Abroad"
+    "destination": "EU"
 }
 ```
 
@@ -90,7 +92,7 @@ get_orders_for_packaging() GET
 {
     "client": "oligo-production",
     "key": "********",
-    "destination": "Abroad"
+    "destination": "EU"
 }
 ```
 
