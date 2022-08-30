@@ -375,7 +375,7 @@ microsynth.microsynth.webshop.place_order() POST
         "customer": "K-1234",
         "customer_request": "please fast",
         "contact": "<pers_id>",
-        "company": "<manufacturer: `Microsynth AG`, `Microsynth Seqlab GmbH`, `Microsynth Austria GmbH`, `Microsynth France SAS`>"
+        "company": "<manufacturer: `Microsynth AG`, `Microsynth Seqlab GmbH`, `Microsynth Austria GmbH`, `Microsynth France SAS`>",
         "delivery_address": "<pers_id>",
         "invoice_address": "<pers_id>",
         "product_type", "<product_type: `Oligos`, `Sequencing`, `Labels`, `NGS` or `FLA`>",
