@@ -6,7 +6,7 @@
 ```
 {
     "usr": "production@example.com",
-    "pwd": "1234"
+    "pwd": "*****"
 }
 ``` 
 
