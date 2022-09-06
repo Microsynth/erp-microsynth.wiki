@@ -144,6 +144,24 @@ get_orders_for_packaging() GET
     }
 }
 ```
+## Print delivery label
+print_delivery_label() GET
+### Parameters
+```
+{
+    "sid": "<session id>",
+    "delivery_note": "DN-01234"
+}
+```
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "received"
+    }
+}
+```
 
 ## Oligo Order packaged
 oligo_order_packaged() POST
