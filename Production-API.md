@@ -158,7 +158,7 @@ print_delivery_label() GET
 {
     "message": {
         "success": true,
-        "message": "received"
+        "message": "OK"
     }
 }
 ```
