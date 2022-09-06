@@ -73,8 +73,7 @@ destination codes are "CH", "EU", "ROW" (see Country:Export Code)
 ### Parameters
 ```
 {
-    "client": "oligo-production",
-    "key": "********",
+    "sid": "<session id>",
     "destination": "EU"
 }
 ```
@@ -95,8 +94,7 @@ get_next_order_for_packaging() GET
 ### Parameters
 ```
 {
-    "client": "oligo-production",
-    "key": "********",
+    "sid": "<session id>",
     "destination": "EU"
 }
 ```
@@ -122,8 +120,7 @@ get_orders_for_packaging() GET
 ### Parameters
 ```
 {
-    "client": "oligo-production",
-    "key": "********",
+    "sid": "<session id>",
     "destination": "EU"
 }
 ```
@@ -153,8 +150,7 @@ oligo_order_packaged() POST
 ### Parameters 
 ```
 {
-    "client": "oligo-production",
-    "key": "********",
+    "sid": "<session id>",
     "delivery_note": "DN-01234"
 }
 ```
