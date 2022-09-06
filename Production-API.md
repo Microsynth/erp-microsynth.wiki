@@ -37,8 +37,6 @@
 ### Parameters 
 ```
 {
-    "client": "oligo-production",
-    "key": "********",
     "sid": "<session id>",
     "content": {
         "oligos": [
