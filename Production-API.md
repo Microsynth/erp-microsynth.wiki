@@ -1,6 +1,6 @@
 # API Draft 
 ## Oligo Status Changed
-oligo_status_changed() POST
+/api/method/microsynth.microsynth.production.oligo_status_changed() POST
 ### Parameters 
 ```
 {
