@@ -31,6 +31,8 @@
 	"full_name": "Production"
 }
 ```
+### Note
+* Keep the sid for later requests
 
 ## Oligo Status Changed
 /api/method/microsynth.microsynth.production.oligo_status_changed() POST
