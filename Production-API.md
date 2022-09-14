@@ -1,6 +1,6 @@
 # API Draft 
 ## Login 
-/api/method/microsynth.microsynth.production.login() POST
+/api/method/microsynth.microsynth.utils.login() POST
 
 ### Parameters 
 ```
