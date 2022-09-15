@@ -172,16 +172,16 @@ address_line2 is an optional parameter
 ### Response
 ```
 {
-	"message": {
-		"success": true,
-		"message": "OK",
-		"addresses": [
-			{
-				"person_id": "654321",
-				"customer_id": "123456"
-			}
-		]
-	}
+    "message": {
+        "success": true,
+        "message": "OK",
+        "addresses": [
+            {
+                "person_id": "654321",
+                "customer_id": "123456"
+            }
+        ]
+    }
 }
 ```
 
