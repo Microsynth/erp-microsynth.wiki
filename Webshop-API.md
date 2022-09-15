@@ -101,6 +101,7 @@ microsynth.microsynth.webshop.get_user_details GET
 ```
 
 ### Response
+#### OK
 ```
 {
     "message": {
@@ -117,6 +118,15 @@ microsynth.microsynth.webshop.get_user_details GET
                 (...)
             }]
         }
+    }
+}
+```
+#### Error
+```
+{
+    "message": {
+        "success": false,
+        "message": "No customer linked"
     }
 }
 ```
