@@ -132,6 +132,7 @@ microsynth.microsynth.webshop.get_customer_details GET
 ```
 
 ### Response
+#### OK
 ```
 {
     "message": {
@@ -145,6 +146,15 @@ microsynth.microsynth.webshop.get_customer_details GET
                 (...)
             }]
         }
+    }
+}
+```
+#### Error
+```
+{
+    "message": {
+        "success": false,
+        "message": "Customer disabled"
     }
 }
 ```
