@@ -61,8 +61,7 @@ microsynth.microsynth.webshop.create_update_customer POST
 ### Parameters 
 ```
 {
-    "client": "webshop",
-    "key": "********",
+    "sid": "<session id>",
     "customer_data": {
         "customer_name": "Kunde",
         "customer_id": "123456",
@@ -96,8 +95,7 @@ microsynth.microsynth.webshop.get_user_details GET
 ### Parameters 
 ```
 {
-    "client": "webshop",
-    "key": "********",
+    "sid": "<session id>",
     "person_id": "<person_id>"
 }
 ```
@@ -128,8 +126,7 @@ microsynth.microsynth.webshop.get_customer_details GET
 ### Parameters 
 ```
 {
-    "client": "webshop",
-    "key": "********",
+    "sid": "<session id>",
     "customer_id": "<customer_id>"
 }
 ```
@@ -157,8 +154,7 @@ microsynth.microsynth.webshop.address_exists GET
 ### Parameters 
 ```
 {
-    "client": "webshop",
-    "key": "********",
+    "sid": "<session id>",
     "address": {
         "address_line1": "Bahnhofstrasse 15",
         "pincode": "8400",
@@ -190,8 +186,7 @@ microsynth.microsynth.webshop.request_quote() POST
 ### Parameters 
 ```
 {
-    "client": "webshop",
-    "key": "********",
+    "sid": "<session id>",
     "content": {
         "customer": "K-1234",
         "customer_request": "Scale 0.5 um",
@@ -240,8 +235,7 @@ microsynth.microsynth.webshop.get_quotations() GET
 ### Parameters
 ```
 {
-    "client": "webshop",
-    "key": "********",
+    "sid": "<session id>",
     "customer": "K-1234"
 }
 ```
@@ -269,8 +263,7 @@ microsynth.microsynth.webshop.get_quotation_detail() GET
 ### Parameters
 ```
 {
-    "client": "webshop",
-    "key": "********",
+    "sid": "<session id>",
     "reference": "QTN-00012"
 }
 ```
@@ -317,8 +310,7 @@ microsynth.microsynth.webshop.get_item_prices() GET
 ### Parameters
 ```
 {
-    "client": "webshop",
-    "key": "********",
+    "sid": "<session id>",
     "content": {
         "customer": "K-1234",
         "items": [
@@ -367,8 +359,7 @@ microsynth.microsynth.webshop.get_shipping_items() GET
 Note_ optional either **customer_id** or **country** possible
 ```
 {
-    "client": "webshop",
-    "key": "********",
+    "sid": "<session id>",
     "customer_id": "K-1234",
 }
 ```
@@ -404,8 +395,7 @@ microsynth.microsynth.webshop.place_order() POST
 ### Parameters
 ```
 {
-    "client": "webshop",
-    "key": "********",
+    "sid": "<session id>",
     "content": {
         "customer": "K-1234",
         "customer_request": "please fast",
