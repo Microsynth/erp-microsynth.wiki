@@ -413,6 +413,8 @@ Note_ optional either **customer_id** or **country** possible
 ## Place Order
 microsynth.microsynth.webshop.place_order() POST
 ### Parameters
+Note: use in the items (shipping items) the "rate" attribute to set the actual shipping rate (fallback is item price of shipping item)
+
 ```
 {
     "sid": "<session id>",
@@ -462,7 +464,8 @@ microsynth.microsynth.webshop.place_order() POST
         "items": [
             {
                 "item_code": "1102",
-                "qty": 1
+                "qty": 1,
+                "rate": 1.10
             }
         ]
     }
