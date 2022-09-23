@@ -98,6 +98,7 @@ microsynth.microsynth.webshop.create_update_address POST
     "sid": "<session id>",
     "address": {
         "person_id": "222213",
+        "customer_id": "8003",
         "address_line1": "Bahnhofstrasse 12",
         "pincode": "8400",
         "city": "Winterthur",
