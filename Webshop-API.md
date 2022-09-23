@@ -90,6 +90,33 @@ microsynth.microsynth.webshop.create_update_customer POST
 }
 ```
 
+## Create/update address
+microsynth.microsynth.webshop.create_update_address POST
+### Parameters 
+```
+{
+    "sid": "<session id>",
+    "address": {
+        "person_id": "222213",
+        "adr_type": "Shipping",
+        "address_line1": "Bahnhofstrasse 12",
+        "pincode": "8400",
+        "city": "Winterthur",
+        "country": "ch"
+    }
+}
+```
+
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK"
+    }
+}
+```
+
 ## Get user details
 microsynth.microsynth.webshop.get_user_details GET
 ### Parameters 
