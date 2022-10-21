@@ -56,7 +56,10 @@
     }
 }
 ```
-
+#### Status
+* `Open`
+* `Completed`
+* `Canceled`
 ### Response
 ```
 {
