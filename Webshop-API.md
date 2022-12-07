@@ -514,13 +514,15 @@ microsynth.microsynth.webshop.update_punchout_details() POST
 ### Request
 ```
 {
-    "client": "webshop",
-    "key": "********",
+    "sid": "<session id>",
     "person_id": <person_id>,
+    "punchout_shop": <punchout_shop>,
     "punchout_buyer": <punchout_buyer>,
     "punchout_identifier": <punchout_identifier>
 }
 ```
+#### Note
+* `<punchout_shop>` should be filled with data from `Punchout.BuyerShops.ShortName`
 ### Response
 ```
 {
