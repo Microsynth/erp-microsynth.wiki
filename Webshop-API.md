@@ -460,6 +460,8 @@ Note: use in the items (shipping items) the "rate" attribute to set the actual s
             {
                 "name": "oligo1",
                 "oligo_web_id": "84554",
+                "substance_type": "O-Methyl-RNA",
+                "sequence": "ACGTACGTACGTACT"
                 "items": [
                     {
                         "item_code": "0010",
