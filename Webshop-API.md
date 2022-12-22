@@ -204,8 +204,12 @@ microsynth.microsynth.webshop.contact_exists GET
     "sid": "<session id>",
     "contact": {
         "e-mail": "rolf.suter@microsynth.ch",
-        "external_contact_id": "xyz",
-        "customer_id": "8003"
+        "customer_id": "8003",
+        "first_name": "Rolf",
+        "last_name": "Suter"
+        "department": "IT App",
+        "institute": "myInstitute",
+        "room": "myOffice"
     }
 }
 ```
@@ -221,7 +225,10 @@ microsynth.microsynth.webshop.contact_exists GET
         "success": true,
         "message": "OK",
         "contacts": [
-            { <<contact object>> }
+            {
+                "contact_id": "215856",
+                "customer_id": "8003"
+            }
         ]
     }
 }
