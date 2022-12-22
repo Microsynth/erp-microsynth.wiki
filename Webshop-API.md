@@ -196,6 +196,37 @@ microsynth.microsynth.webshop.get_customer_details GET
 }
 ```
 
+## Check if contact exists 
+microsynth.microsynth.webshop.contact_exists GET
+### Parameters 
+```
+{
+    "sid": "<session id>",
+    "contact": {
+        "e-mail": "rolf.suter@microsynth.ch",
+        "external_contact_id": "xyz",
+        "customer_id": "8003"
+    }
+}
+```
+
+#### Note
+* customer_id is mandatory
+* e-mail or external_contact_id is mandatory (one can be `null`)
+
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "contacts": [
+            { <<contact object>> }
+        ]
+    }
+}
+```
+
 ## Check if address exists
 microsynth.microsynth.webshop.address_exists GET
 ### Parameters 
