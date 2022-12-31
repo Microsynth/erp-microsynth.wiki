@@ -206,7 +206,7 @@ microsynth.microsynth.webshop.contact_exists GET
         "e-mail": "rolf.suter@microsynth.ch",
         "customer_id": "8003",
         "first_name": "Rolf",
-        "last_name": "Suter"
+        "last_name": "Suter",
         "department": "IT App",
         "institute": "myInstitute",
         "room": "myOffice"
