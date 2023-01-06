@@ -109,7 +109,7 @@ microsynth.microsynth.webshop.create_update_contact POST
         "institute_key": "myInstituteKey",
         "room": "myRoom",
         "group_leader": "me",
-        "address": 215856,
+        "address": "215856",
         "receive_updates_per_email": "Mailing",
         "punchout_identifier": "myPunchoutIdentifier",
         "newsletter_registration_state": "pending",
