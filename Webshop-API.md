@@ -89,6 +89,44 @@ microsynth.microsynth.webshop.create_update_customer POST
     }
 }
 ```
+## Create/update contact
+microsynth.microsynth.webshop.create_update_contact POST
+### Parameters
+```
+{
+    "sid": "<session id>",
+    "contact": {
+        "person_id": "242082",
+        "salutation": "Mr.",
+        "title": "Prof.",
+        "first_name": "John",
+        "last_name": "Doe",
+        "email": "john.doe@microsynth.ch",
+        "email_cc": "john.doe@othermail.com",
+        "phone_number": "+41 79 123 45 67",
+        "institute": "myInstitute",
+        "department": "myDepartment",
+        "institute_key": "myInstituteKey",
+        "room": "myRoom",
+        "group_leader": "me",
+        "address": 215856,
+        "receive_updates_per_email": "Mailing",
+        "punchout_identifier": "myPunchoutIdentifier",
+        "newsletter_registration_state": "pending",
+        "newsletter_registration_date": "05.01.2023 21:39:42",
+        "newsletter_unregistration_date": "06.01.2023 10:50:42"
+    }
+}
+```
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK"
+    }
+}
+```
 
 ## Create/update address
 microsynth.microsynth.webshop.create_update_address POST
