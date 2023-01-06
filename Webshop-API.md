@@ -315,7 +315,7 @@ microsynth.microsynth.webshop.request_quote() POST
 }
 ```
 
-## Get Quotes
+## Get Quotations for Customer
 microsynth.microsynth.webshop.get_quotations() GET
 ### Parameters
 ```
@@ -337,6 +337,51 @@ microsynth.microsynth.webshop.get_quotations() GET
                 "currency": "CHF",
                 "date": "2022-04-05",
                 "customer_request": "Scale 0.5 um"
+            }
+        ]
+    }
+}
+```
+
+## Get Quotations with Items for Contact
+microsynth.microsynth.webshop.get_quotations() GET
+### Parameters
+```
+{
+    "sid": "<session id>",
+    "Contact": "215856"
+}
+```
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "quotations": [
+            {
+                "name": "QTN-2300029",
+                "quotation_type": "Labels",
+                "currency": "CHF",
+                "net_total": 15300.0,
+                "transaction_date": "2023-01-06",
+                "customer_request": null,
+                "item_code": "3000",
+                "description": "Economy Run Labels",
+                "qty": 1000.0,
+                "rate": 10.5
+            },
+            {
+                "name": "QTN-2300029",
+                "quotation_type": "Labels",
+                "currency": "CHF",
+                "net_total": 15300.0,
+                "transaction_date": "2023-01-06",
+                "customer_request": null,
+                "item_code": "3100",
+                "description": "Economy Run Plus Plate Labels",
+                "qty": 10.0,
+                "rate": 480.0
             }
         ]
     }
