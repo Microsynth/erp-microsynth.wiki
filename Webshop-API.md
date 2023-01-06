@@ -344,7 +344,7 @@ microsynth.microsynth.webshop.get_quotations() GET
 ```
 
 ## Get Quotations with Items for Contact
-microsynth.microsynth.webshop.get_quotations() GET
+microsynth.microsynth.webshop.get_contact_quotations() GET
 ### Parameters
 ```
 {
