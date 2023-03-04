@@ -576,7 +576,7 @@ Note: use in the items (shipping items) the "rate" attribute to set the actual s
         "delivery_address": "<Address Name>",
         "invoice_contact": "<Contact Name/Person ID>",
         "invoice_address": "<Address Name>",
-        "product_type": "<product_type: `Oligos`, `Sequencing`, `Labels`, `NGS` or `FLA`>",
+        "product_type": "<product_type: `Oligos`, `Sequencing`, `Labels`, `NGS`, `FLA`, `Material` or `Service`>",
         "is_punchout": 0,
         "web_order_id": "12345",
         "po_no": "OrderRequest_1234",
