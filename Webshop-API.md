@@ -630,7 +630,11 @@ Note: use in the items (shipping items) the "rate" attribute to set the actual s
     "message": {
         "success": true,
         "message": "OK",
-        "reference": "OC-00012"
+        "reference": "OC-00012",
+        "currency": "EUR",
+        "net_amount": 230.00,
+        "tax_amount": 46.00,
+        "gross_amount": 276.00
     }
 }
 ```
@@ -724,6 +728,28 @@ microsynth.microsynth.webshop.get_companies() GET
                 "country": "Schweiz"
             }
         ]
+    }
+}
+```
+
+## Create stripe payment record
+microsynth.microsynth.webshop.create_payment() POST
+### Request
+```
+{
+    "client": "webshop",
+    "key": "********",
+    "sales_order": "SO-23001234",
+    "stripe_reference": "09437520937450932745"
+}
+```
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "reference": "PE-2300567"
     }
 }
 ```
