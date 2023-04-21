@@ -39,7 +39,6 @@
 ```
 {
     "client": "webshop",
-    "key": "********",
     "myProperty": "myValue"
 }
 ```
@@ -668,8 +667,7 @@ microsynth.microsynth.webshop.update_newsletter_state() POST
 ### Request
 ```
 {
-    "client": "webshop",
-    "key": "********",
+    "sid": "<session id>",
     "person_id": <person_id>,
     "newsletter_state": "registered"
 }
@@ -689,8 +687,7 @@ microsynth.microsynth.webshop.update_address_gps() POST
 ### Request
 ```
 {
-    "client": "webshop",
-    "key": "********",
+    "sid": "<session id>",
     "person_id": <person_id>,
     "gps_lat": 47.4991723,
     "gps_long": 8.7291498
@@ -711,8 +708,7 @@ microsynth.microsynth.webshop.get_companies() GET
 ### Request
 ```
 {
-    "client": "webshop",
-    "key": "********"
+    "sid": "<session id>"
 }
 ```
 ### Response
@@ -737,8 +733,7 @@ microsynth.microsynth.webshop.create_payment() POST
 ### Request
 ```
 {
-    "client": "webshop",
-    "key": "********",
+    "sid": "<session id>",
     "sales_order": "SO-23001234",
     "stripe_reference": "09437520937450932745"
 }
