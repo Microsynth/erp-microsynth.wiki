@@ -583,7 +583,6 @@ Note: use in the items (shipping items) the "rate" attribute to set the actual s
             {
                 "name": "oligo1",
                 "web_id": "84554",
-                "status": "Open",
                 "substance_type": "O-Methyl-RNA",
                 "sequence": "ACGTACGTACGTACT",
                 "items": [
@@ -745,7 +744,7 @@ microsynth.microsynth.webshop.create_payment() POST
     "message": {
         "success": true,
         "message": "OK",
-        "reference": "PE-2300567"
+        "reference": "SI-2300567"
     }
 }
 ```
