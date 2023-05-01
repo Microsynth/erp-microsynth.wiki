@@ -183,7 +183,10 @@ microsynth.microsynth.webshop.get_user_details GET
             },
             "addresses": [{
                 (...)
-            }]
+            }],
+            "invoice_contact": {
+                (...)
+            }
         }
     }
 }
