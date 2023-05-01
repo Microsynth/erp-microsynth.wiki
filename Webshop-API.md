@@ -32,7 +32,8 @@
 }
 ```
 ### Note
-* Keep the sid for later requests
+* ~~Keep the sid for later requests~~
+* The sid is stored in the cookies and not required for later requests. It can be obmitted in the subsequent requests
 
 ## General format
 ### Request
