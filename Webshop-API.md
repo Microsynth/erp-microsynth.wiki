@@ -222,6 +222,9 @@ microsynth.microsynth.webshop.get_customer_details GET
             "customer": {
                 (...)
             },
+            "invoice_contact": {
+                (...)
+            },
             "addresses": [{
                 (...)
             }]
