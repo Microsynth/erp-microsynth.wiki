@@ -154,7 +154,6 @@ microsynth.microsynth.webshop.create_update_customer POST
 ### Parameters 
 ```
 {
-    "sid": "<session id>",
     "customer_data": {
         "customer_name": "Kunde",
         "customer_id": "123456",
@@ -187,7 +186,6 @@ microsynth.microsynth.webshop.create_update_contact POST
 ### Parameters
 ```
 {
-    "sid": "<session id>",
     "contact": {
         "person_id": "242082",
         "salutation": "Mr.",
@@ -228,7 +226,6 @@ microsynth.microsynth.webshop.create_update_address POST
 ### Parameters 
 ```
 {
-    "sid": "<session id>",
     "address": {
         "person_id": "222213",
         "customer_id": "8003",
@@ -255,7 +252,6 @@ microsynth.microsynth.webshop.get_user_details GET
 ### Parameters 
 ```
 {
-    "sid": "<session id>",
     "person_id": "<person_id>"
 }
 ```
@@ -299,7 +295,6 @@ microsynth.microsynth.webshop.get_customer_details GET
 ### Parameters 
 ```
 {
-    "sid": "<session id>",
     "customer_id": "<customer_id>"
 }
 ```
@@ -340,7 +335,6 @@ microsynth.microsynth.webshop.contact_exists GET
 ### Parameters 
 ```
 {
-    "sid": "<session id>",
     "contact": {
         "e-mail": "rolf.suter@microsynth.ch",
         "customer_id": "8003",
@@ -378,7 +372,6 @@ microsynth.microsynth.webshop.address_exists GET
 ### Parameters 
 ```
 {
-    "sid": "<session id>",
     "address": {
         "address_line1": "Bahnhofstrasse 15",
         "pincode": "8400",
@@ -410,7 +403,6 @@ microsynth.microsynth.webshop.request_quote() POST
 ### Parameters 
 ```
 {
-    "sid": "<session id>",
     "content": {
         "customer": "K-1234",
         "customer_request": "Scale 0.5 um",
@@ -459,7 +451,6 @@ microsynth.microsynth.webshop.get_quotations() GET
 ### Parameters
 ```
 {
-    "sid": "<session id>",
     "customer": "K-1234"
 }
 ```
@@ -487,7 +478,6 @@ microsynth.microsynth.webshop.get_contact_quotations() GET
 ### Parameters
 ```
 {
-    "sid": "<session id>",
     "Contact": "215856"
 }
 ```
@@ -532,7 +522,6 @@ microsynth.microsynth.webshop.get_quotation_detail() GET
 ### Parameters
 ```
 {
-    "sid": "<session id>",
     "reference": "QTN-00012"
 }
 ```
@@ -579,7 +568,6 @@ microsynth.microsynth.webshop.get_item_prices() GET
 ### Parameters
 ```
 {
-    "sid": "<session id>",
     "content": {
         "customer": "K-1234",
         "items": [
@@ -628,7 +616,6 @@ microsynth.microsynth.webshop.get_shipping_items() GET
 Note_ optional either **customer_id** or **country** possible
 ```
 {
-    "sid": "<session id>",
     "customer_id": "K-1234",
 }
 ```
@@ -666,7 +653,6 @@ Note: use in the items (shipping items) the "rate" attribute to set the actual s
 
 ```
 {
-    "sid": "<session id>",
     "content": {
         "customer": "K-1234",
         "customer_request": "please fast",
@@ -743,7 +729,6 @@ microsynth.microsynth.webshop.update_punchout_details() POST
 ### Request
 ```
 {
-    "sid": "<session id>",
     "person_id": <person_id>,
     "punchout_shop": <punchout_shop>,
     "punchout_buyer": <punchout_buyer>,
@@ -767,7 +752,6 @@ microsynth.microsynth.webshop.update_newsletter_state() POST
 ### Request
 ```
 {
-    "sid": "<session id>",
     "person_id": <person_id>,
     "newsletter_state": "registered"
 }
@@ -787,7 +771,6 @@ microsynth.microsynth.webshop.update_address_gps() POST
 ### Request
 ```
 {
-    "sid": "<session id>",
     "person_id": <person_id>,
     "gps_lat": 47.4991723,
     "gps_long": 8.7291498
@@ -807,9 +790,6 @@ microsynth.microsynth.webshop.update_address_gps() POST
 microsynth.microsynth.webshop.get_companies() GET
 ### Request
 ```
-{
-    "sid": "<session id>"
-}
 ```
 ### Response
 ```
@@ -833,7 +813,6 @@ microsynth.microsynth.webshop.create_payment() POST
 ### Request
 ```
 {
-    "sid": "<session id>",
     "sales_order": "SO-23001234",
     "stripe_reference": "09437520937450932745"
 }
