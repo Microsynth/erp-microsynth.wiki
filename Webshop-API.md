@@ -56,6 +56,99 @@
 
 Note: _message.message_ will contain a human-readable output; can be _null_ in success cases
 
+## Register user
+microsynth.microsynth.webshop.register_user POST
+### Parameters
+```
+{
+    "user_data": {
+        "customer": {
+            "name": "840004",
+            "customer_name": "del_company",
+            "customer_approved": 0,
+            "invoicing_method": "Email/Post",
+            "tax_id": null,
+            "siret": null,
+            "invoice_to": "840004",
+            "punchout_shop_id": 6,
+            "punchout_shop": "UNI-ZUR"
+        },
+        "contact": {
+            "name": "240013",
+            "first_name": "del_first_name",
+            "last_name": "del_last_name",
+            "address": "240013",
+            "email": "del@mail.com",
+            "email_cc": "2nd_del@mail.com",
+            "phone_number": "0123654",
+            "institute": "del_institute",
+            "department": "del_department",
+            "group_leader": null,
+            "salutation": null,
+            "title": null,
+            "room": "del_room",
+            "receive_updates_per_email": 0,
+            "punchout_identifier": "my_punchout_id",
+            "newsletter_registration_state": "unknown",
+            "newsletter_registration_date": "0001-01-01T00:00:00"
+        },
+        "invoice_contact": {
+            "name": "840004",
+            "first_name": "-",
+            "last_name": null,
+            "address": "840004",
+            "email": "inv@mail.com",
+            "phone_number": "0123654",
+            "institute": "inv_institute",
+            "department": "inv_department",
+            "group_leader": null,
+            "salutation": null,
+            "title": null,
+            "room": "inv_room"
+        },
+        "addresses": [
+            {
+                "name": "240013",
+                "customer_address_id": null,
+                "address_type": "Shipping",
+                "overwrite_company": null,
+                "address_line1": "del_street",
+                "address_line2": null,
+                "pincode": "del-0123",
+                "city": "del_town",
+                "country": "Switzerland",
+                "is_shipping_address": 1,
+                "is_primary_address": 0
+            },
+            {
+                "name": "840004",
+                "customer_address_id": null,
+                "address_type": "Billing",
+                "overwrite_company": null,
+                "address_line1": "inv_street",
+                "address_line2": null,
+                "pincode": "inv-4567",
+                "city": "inv_town",
+                "country": "Switzerland",
+                "email": null,
+                "is_shipping_address": 0,
+                "is_primary_address": 1
+            }
+        ]
+    }
+}
+```
+
+### Response 
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK"
+    }
+}
+```
+
 ## Create/update customer
 microsynth.microsynth.webshop.create_update_customer POST
 ### Parameters 
