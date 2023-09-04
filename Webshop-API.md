@@ -151,6 +151,8 @@ microsynth.microsynth.webshop.register_user POST
 
 ## Create/update customer
 microsynth.microsynth.webshop.create_update_customer POST
+### Important Note
+* This endpoint is deprecated and will be removed soon
 ### Parameters 
 ```
 {
@@ -181,6 +183,33 @@ microsynth.microsynth.webshop.create_update_customer POST
     }
 }
 ```
+
+## Update customer
+microsynth.microsynth.webshop.update_customer POST
+### Parameters 
+```
+{
+    "customer": {
+        "customer_name": "Company Name",
+        "customer_id": "123456",
+        "tax_id": "CHE-123.456.789",
+        "siret": "732 829 320 00074",
+        "invoicing_method": "Email/Post"
+    }
+}
+```
+
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK"
+    }
+}
+```
+
+
 ## Create/update contact
 microsynth.microsynth.webshop.create_update_contact POST
 ### Parameters
