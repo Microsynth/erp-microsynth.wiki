@@ -190,8 +190,8 @@ microsynth.microsynth.webshop.update_customer POST
 ```
 {
     "customer": {
-        "customer_name": "Company Name",
         "customer_id": "123456",
+        "customer_name": "Company Name",
         "tax_id": "CHE-123.456.789",
         "siret": "732 829 320 00074",
         "invoicing_method": "Email/Post"
