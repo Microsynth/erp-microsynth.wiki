@@ -700,6 +700,11 @@ Note: use in the items (shipping items) the "rate" attribute to set the actual s
                 "web_id": "84554",
                 "substance_type": "O-Methyl-RNA",
                 "sequence": "ACGTACGTACGTACT",
+                "scale": "1.0 µmol",
+                "purification": "Desalted",
+                "phys_cond": "Dried",
+                "data_sheet": "Type 7",
+                "aliquots": "2 nmol",
                 "items": [
                     {
                         "item_code": "0010",
@@ -751,6 +756,15 @@ Note: use in the items (shipping items) the "rate" attribute to set the actual s
         "gross_amount": 276.00
     }
 }
+```
+
+### Options
+```
+scale: '', 'Genomics', '0.04 µmol', '0.2 µmol', '1.0 µmol', '15 µmol'
+purification: '', 'Desalted', 'HPLC + Dialysis', 'HPLC', 'PAGE', 'IEX-HPLC'
+phys_cond: '', 'Dried', '100 nmol/ml'
+data_sheet: '', 'Standard', 'Type 1', 'Type 2', 'Type 3', 'Type 4', 'Type 5', 'Type 6', 'Type 7'
+aliquots: '', 'No', '2 nmol', '5 nmol'
 ```
 
 ## Update punchout details
