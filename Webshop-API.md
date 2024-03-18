@@ -675,6 +675,45 @@ Note_ optional either **customer_id** or **country** possible
 }
 ```
 
+## Get Shipping Items for a Contact
+microsynth.microsynth.webshop.get_contact_shipping_items() GET
+### Parameters
+```
+{
+    "contact": "238938"
+}
+```
+
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "currency": "EUR",
+        "shipping_items": [
+            {
+                "item": "1106",
+                "item_name": "German Post Standard",
+                "qty": 1.0,
+                "rate": 3.0,
+                "threshold": 20.0,
+                "preferred_express": 0
+            },
+            {
+                "item": "1108",
+                "item_name": "Courier Service (with Tracking)",
+                "qty": 1.0,
+                "rate": 10.7,
+                "threshold": 1500.0,
+                "preferred_express": 1
+            }
+        ]
+    }
+}
+```
+
+
 ## Place Order
 microsynth.microsynth.webshop.place_order() POST
 ### Parameters
