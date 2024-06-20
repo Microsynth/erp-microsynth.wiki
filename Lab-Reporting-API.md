@@ -1,5 +1,5 @@
 ## Create Analysis Report
-/api/method/microsynth.microsynth.laboratory_reporting.create_analysis_report() POST
+/api/method/microsynth.microsynth.lab_reporting.create_analysis_report() POST
 ### Parameters 
 ```
 {
