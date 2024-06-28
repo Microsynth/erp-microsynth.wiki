@@ -50,7 +50,7 @@
           "sales_order": "SO-BAL-24027754",
           "web_order_id": "4103829",
           "cc_mails": [ "me@mail.com", "somebody@mail.com" ],
-          "analysis_reports": [ "AR-2400001", "AR-2400001" ]           
+          "analysis_reports": [ "AR-2400001", "AR-2400002" ]           
     }
 }
 ```
