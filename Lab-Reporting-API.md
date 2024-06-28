@@ -40,3 +40,26 @@
     }
 }
 ```
+
+## Transmit Analysis Reports
+/api/method/microsynth.microsynth.lab_reporting.transmit_analysis_reports() POST
+### Parameters 
+```
+{
+    "content": {
+          "sales_order": "SO-BAL-24027754",
+          "web_order_id": "4103829",
+          "cc_mails": [ "me@mail.com", "somebody@mail.com" ],
+          "analysis_reports": [ "AR-2400001", "AR-2400001" ]           
+    }
+}
+```
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+    }
+}
+```
