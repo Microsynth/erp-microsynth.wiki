@@ -26,7 +26,8 @@
                   "comment": "This is a sample specific HTML comment."
               }
           ],
-          "comment": "The results refer only to the portion of the sample Microsynth has analyzed. They might not be assigned unconditionally to the whole sample. Microsynth shall not in any event be liable for incidential, consequential or special damages in relation with carried out analysis and corresponding results.<br>This report is the confidential property of the client addressed. The report may only be reproduced in full. Publication of extracts from this report is not permitted without written approval from Microsynth."
+          "comment": "comment on report level",
+          "disclaimer": "The results refer only to the portion of the sample Microsynth has analyzed. They might not be assigned unconditionally to the whole sample. Microsynth shall not in any event be liable for incidential, consequential or special damages in relation with carried out analysis and corresponding results.<br>This report is the confidential property of the client addressed. The report may only be reproduced in full. Publication of extracts from this report is not permitted without written approval from Microsynth."
     }
 }
 ```
