@@ -1,5 +1,26 @@
 ## Get unused labels
-microsynth.microsynth.webshop.get_unused_labels GET
+`microsynth.microsynth.webshop.get_unused_labels` **GET**
+### Parameters
+```
+{
+    "contacts": [ "215856", "237365" ]
+}
+```
+### Response
+```
+{
+    "labels": [
+        {
+            "item": "6030",
+            "barcode": "MY00042"
+        },
+        {
+            "item": "6030",
+            "barcode": "MY00043"
+        }
+    ]
+}
+```
 
 ## Register labels
 ## Unregister labels
