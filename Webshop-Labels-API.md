@@ -9,18 +9,22 @@
 ### Response
 ```
 {
-    "labels": [
-        {
-            "item": "6030",
-            "barcode": "MY00042",
-            "status": "unused"
-        },
-        {
-            "item": "6030",
-            "barcode": "MY00043",
-            "status": "unused"
-        }
-    ]
+    "message": {
+        "success": true,
+        "message": "OK",
+        "labels": [
+            {
+                "item": "6030",
+                "barcode": "MY00042",
+                "status": "unused"
+            },
+            {
+                "item": "6030",
+                "barcode": "MY00043",
+                "status": "unused"
+            }
+        ]
+    }
 }
 ```
 
