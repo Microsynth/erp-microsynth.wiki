@@ -126,3 +126,7 @@
     }
 }
 ```
+
+## Change Label Type
+* There is often a warning from the webshop, that the label type was changed.
+* How should the system behave?
