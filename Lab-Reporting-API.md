@@ -1,3 +1,36 @@
+## Fetch Sales Order Samples
+/api/method/microsynth.microsynth.lab_reporting.get_sales_order_samples() GET
+### Parameters
+```
+{
+    "web_order_id": "9037231"
+}
+```
+
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "samples": [
+            {
+                "name": "SAMPLE192342",
+                "sample_name": "myWebshopSampleName",
+                "sequencing_label_id": "8587806",
+                "web_id": "16976474"
+            },
+            {
+                "name": "SAMPLE192343",
+                "sample_name": "myWebshopSampleName",
+                "sequencing_label_id": "8587807",
+                "web_id": "16976475"
+            }
+        ]
+    }
+}
+```
+
 ## Create Analysis Report
 /api/method/microsynth.microsynth.lab_reporting.create_analysis_report() POST
 ### Parameters 
