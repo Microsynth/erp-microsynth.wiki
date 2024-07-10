@@ -13,6 +13,8 @@
     "message": {
         "success": true,
         "message": "OK",
+        "sales_order": "SO-BAL-24027754",
+        "web_order_id": "9037231",
         "samples": [
             {
                 "name": "SAMPLE192342",
