@@ -1,5 +1,5 @@
 ## Fetch Sales Order Samples
-/api/method/microsynth.microsynth.lab_reporting.get_sales_order_samples() GET
+/api/method/microsynth.microsynth.lab_reporting.fetch_sales_order_samples() GET
 ### Parameters
 ```
 {
