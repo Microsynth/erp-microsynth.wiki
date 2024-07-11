@@ -304,7 +304,8 @@
 }
 ```
 ### Behavior ERP
-* Check that the Sequencing Labels are NOT used on Sales Order.samples: otherwise throw an error
+* Check that the Sequencing Labels are NOT used on Sales Order.samples of Sales Orders with DocStatus <= 1: otherwise throw an error
+* Only if Sales Order.docstatus = 2: Labels can be reset
 * Check labels
     * if `Sequencing Label.status` <> `unused`: throw an error
 * The `Sequencing Label.sales_order` is the order from ordering the labels. Do not consider this entry.
