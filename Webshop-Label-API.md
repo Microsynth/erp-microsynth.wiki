@@ -229,8 +229,23 @@
 (only valid for status `unused` &rarr; `submitted`)
 
 ### Parameters
-
-
+```
+{
+    "contact": "215856",
+    "labels": [
+        {
+            "item": "6030",
+            "barcode": "MY00042",
+            "status": "submitted"
+        },
+        {
+            "item": "6030",
+            "barcode": "MY00043",
+            "status": "submitted"
+        }
+    ]
+}
+```
 ### Response
 ```
 {
@@ -241,19 +256,26 @@
             {
                 "item": "6030",
                 "barcode": "MY00042",
-                "status": "unused"
+                "status": "submitted"
             },
             {
                 "item": "6030",
                 "barcode": "MY00043",
-                "status": "unused"
+                "status": "submitted"
             }
         ]
     }
 }
 ```
 
-## Set label status unused
+### Behavior ERP
+* Check labels
+    * if `Sequencing Label.status` <> `unused`: throw an error
+    * if `Sequencing Label.registered` and `Sequencing Label.registered_to` <> contact of request: throw an error
+### Note for webshop
+* For registered labels, the webshop user that has registered the label must be provided as contact.
+
+## Set label status unused &rarr; might not be available, use cancel_order
 `microsynth.microsynth.webshop.set_label_unused` **POST**
 (only valid for status `submitted` &rarr; `unused`)
 ### Parameters
