@@ -16,20 +16,83 @@
             {
                 "item": "6030",
                 "barcode": "MY00042",
-                "status": "unused"
+                "status": "unused",
+                "registered": true,
+                "contact": "215856",
+                "registered_to": "215856"
             },
             {
                 "item": "6030",
                 "barcode": "MY00043",
-                "status": "unused"
+                "status": "unused",
+                "registered": true,
+                "contact": "215856",
+                "registered_to": "237365"
             }
         ]
     }
 }
 ```
+### Behavior ERP
+* Only List Sequencing Labels that are either unregistered and have a matching contact or 
+  Sequencing Labels that are registered to a contact in the list.
+* Exclude Sequencing Labels that are registered to a Contact not profided in the list
+### Note for Webshop
+* query might take some time...
+
+### Note for ERP
+* might require an index on Sequencing Label.contact to improve performatce
 
 ## Register labels
-### Request
+`microsynth.microsynth.webshop.register_labels` **POST**
+### Parameters
+
+#### Option 1
+```
+{
+    "registered_to": "215856",
+    "item": "3000",
+    "barcode_start_range": "4896301"
+    "barcode_end_range": "4896350"
+}
+```
+#### Option 2
+```
+{
+    "registered_to": "215856",
+    "labels": [
+        {
+            "item": "6030",
+            "barcode": "MY00042",
+            "status": "unused"
+        },
+        {
+            "item": "6030",
+            "barcode": "MY00043",
+            "status": "unused"
+        }
+    ]
+}
+```
+#### Option 3
+```
+{
+    "labels": [
+        {
+            "item": "6030",
+            "barcode": "MY00042",
+            "status": "unused",
+            "registered_to": "215856"
+        },
+        {
+            "item": "6030",
+            "barcode": "MY00043",
+            "status": "unused",
+            "registered_to": "215856"
+        }
+    ]
+}
+```
 ### Response
 ```
 {
@@ -40,21 +103,90 @@
             {
                 "item": "6030",
                 "barcode": "MY00042",
-                "status": "unused"
+                "status": "unused",
+                "registered": true,
+                "contact": "215856",
+                "registered_to": "215856"
             },
             {
                 "item": "6030",
                 "barcode": "MY00043",
-                "status": "unused"
+                "status": "unused",
+                "registered": true,
+                "contact": "215856",
+                "registered_to": "215856"
             }
         ]
     }
 }
 ```
+### Behavior ERP
+* Check label range
+   * barcode_start_range must be smaller that barcode_end_range
+   * barcode_start_range and barcode_end_range must be in the `Label Range` for the given Item
+   * if not valid: throw an error and do not change anything
+* Check labels
+    * if `Sequencing Label.status` <> `unused`: throw an error
+    * if `Sequencing Label.registered` or `Sequencing Label.registered_to` <> "": throw an error
+
+### Important Note
+* If a label was registered in the webshop, the information is not transfered to the ERP. Requires data migration of the registration.
 
 ## Unregister labels
-(only valid if `Sequencing Label.Contact` matches)
-### Request
+`microsynth.microsynth.webshop.unregister_labels` **POST**
+(only valid if `Sequencing Label.registered_to` matches with the specified webshop user/registered_to of the request)
+### Parameters
+
+#### Option 1
+```
+{
+    "registered_to": "215856",
+    "item": "3000",
+    "barcode_start_range": "4896301"
+    "barcode_end_range": "4896350"
+}
+```
+#### Option 2
+```
+{
+    "registered_to": "215856",
+    "labels": [
+        {
+            "item": "6030",
+            "barcode": "MY00042",
+            "status": "unused"
+        },
+        {
+            "item": "6030",
+            "barcode": "MY00043",
+            "status": "unused"
+        }
+    ]
+}
+```
+#### Option 3 &rarr; NOT AVAILABLE
+* This option will not be implemented because the registered_to user cannot be validated in the ERP
+```
+{
+    "labels": [
+        {
+            "item": "6030",
+            "barcode": "MY00042",
+            "status": "unused",
+            "registered": false,
+            "registered_to": null
+        },
+        {
+            "item": "6030",
+            "barcode": "MY00043",
+            "status": "unused",
+            "registered": false,
+            "registered_to": null
+        }
+    ]
+}
+```
+
 ### Response
 ```
 {
@@ -65,21 +197,36 @@
             {
                 "item": "6030",
                 "barcode": "MY00042",
-                "status": "unused"
+                "status": "unused",
+                "registered": false,
+                "contact": "215856",
+                "registered_to": null
             },
             {
                 "item": "6030",
                 "barcode": "MY00043",
-                "status": "unused"
+                "status": "unused",
+                "registered": false,
+                "contact": "215856",
+                "registered_to": null
             }
         ]
     }
 }
 ```
 
+## Behavior ERP
+* Check label range
+   * barcode_start_range must be smaller that barcode_end_range
+   * barcode_start_range and barcode_end_range must be in the `Label Range` for the given Item
+   * if not valid: throw an error and do not change anything
+* Check that the Sequencing Labels are actually registered to the given contact
+
 ## Set label status submitted
+`microsynth.microsynth.webshop.set_label_submitted` **POST**
 (only valid for status `unused` &rarr; `submitted`)
-### Request
+
+### Parameters
 ### Response
 ```
 {
@@ -103,8 +250,9 @@
 ```
 
 ## Set label status unused
+`microsynth.microsynth.webshop.set_label_unused` **POST**
 (only valid for status `submitted` &rarr; `unused`)
-### Request
+### Parameters
 ### Response
 ```
 {
@@ -127,6 +275,25 @@
 }
 ```
 
+## Cancel Order
+`microsynth.microsynth.webshop.cancel_order` **POST**
+### Reqest
+```
+{
+    "sales_order": "SO-23001234",
+    "web_order_id": 4127800
+}
+```
+
+### Response
+```
+
+```
+
 ## Change Label Type
 * There is often a warning from the webshop, that the label type was changed.
 * How should the system behave?
+* Cancel order and place a new one?
+
+## Additional requirements
+* ensure that registered labels can only be used by a contact of the webshop user group
