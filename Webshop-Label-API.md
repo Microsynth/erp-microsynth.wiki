@@ -278,7 +278,7 @@
 ### Note for webshop
 * For registered labels, the webshop user that has registered the label must be provided as contact.
 
-## Set label status unused &rarr; might not be available, use cancel_order
+## Set label status unused
 `microsynth.microsynth.webshop.set_label_unused` **POST**
 (only valid for status `submitted` &rarr; `unused`)
 ### Parameters
@@ -303,6 +303,12 @@
     }
 }
 ```
+### Behavior ERP
+* Check that the Sequencing Labels are NOT used on Sales Order.samples: otherwise throw an error
+* The `Sequencing Label.sales_order` is the order from ordering the labels. Do not consider this entry.
+
+### Important Note for Webshop
+* Use this endpoint only if there was no Sales Order created in the ERP
 
 ## Cancel Order
 `microsynth.microsynth.webshop.cancel_order` **POST**
@@ -316,8 +322,30 @@
 
 ### Response
 ```
-
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "sales_order": "SO-23001234-1",
+        "web_order_id": 4127800,
+        "labels": [
+            {
+                "item": "6030",
+                "barcode": "MY00042",
+                "status": "unused"
+            },
+            {
+                "item": "6030",
+                "barcode": "MY00043",
+                "status": "unused"
+            }
+        ]
+    }
+}
 ```
+
+### Note for ERP
+* The Sales Order might have been revisioned and has a different number
 
 ## Change Label Type
 * There is often a warning from the webshop, that the label type was changed.
