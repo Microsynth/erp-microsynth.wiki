@@ -36,12 +36,12 @@
 ### Behavior ERP
 * Only List Sequencing Labels that are either unregistered and have a matching contact or 
   Sequencing Labels that are registered to a contact in the list.
-* Exclude Sequencing Labels that are registered to a Contact not profided in the list
+* Exclude Sequencing Labels that are registered to a Contact not provided in the list
 ### Note for Webshop
 * query might take some time...
 
 ### Note for ERP
-* might require an index on Sequencing Label.contact to improve performatce
+* might require an index on Sequencing Label.contact to improve performance
 
 ## Register labels
 `microsynth.microsynth.webshop.register_labels` **POST**
@@ -82,12 +82,14 @@
             "item": "6030",
             "barcode": "MY00042",
             "status": "unused",
+            "registered": true,
             "registered_to": "215856"
         },
         {
             "item": "6030",
             "barcode": "MY00043",
             "status": "unused",
+            "registered": true,
             "registered_to": "215856"
         }
     ]
@@ -165,7 +167,7 @@
 }
 ```
 #### Option 3 &rarr; NOT AVAILABLE
-* This option will not be implemented because the registered_to user cannot be validated in the ERP
+* This option will not be implemented because the registered_to user cannot be validated in the ERP!
 ```
 {
     "labels": [
@@ -227,6 +229,8 @@
 (only valid for status `unused` &rarr; `submitted`)
 
 ### Parameters
+
+
 ### Response
 ```
 {
