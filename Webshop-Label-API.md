@@ -305,6 +305,8 @@
 ```
 ### Behavior ERP
 * Check that the Sequencing Labels are NOT used on Sales Order.samples: otherwise throw an error
+* Check labels
+    * if `Sequencing Label.status` <> `unused`: throw an error
 * The `Sequencing Label.sales_order` is the order from ordering the labels. Do not consider this entry.
 
 ### Important Note for Webshop
