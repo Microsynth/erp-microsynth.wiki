@@ -5,3 +5,4 @@ Welcome to the erp-microsynth wiki!
 * [[Lab Reporting API]]
 * [[Production API]]
 * [[Webshop API]]
+* [[Webshop Label API]]
