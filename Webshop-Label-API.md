@@ -220,7 +220,7 @@
 }
 ```
 
-## Behavior ERP
+### Behavior ERP
 * Check label range
    * barcode_start_range must be smaller that barcode_end_range
    * barcode_start_range and barcode_end_range must be in the `Label Range` for the given Item
