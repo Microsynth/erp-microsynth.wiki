@@ -3,7 +3,8 @@
 ### Parameters
 ```
 {
-    "contacts": [ "215856", "237365" ]
+    "contacts": [ "215856", "237365" ],
+    "items": [ "6030", "6031" ]
 }
 ```
 ### Response
@@ -39,12 +40,62 @@
 * Only List Sequencing Labels that are either unregistered and have a matching contact or 
   Sequencing Labels that are registered to a contact in the list.
 * Exclude Sequencing Labels that are registered to a Contact not provided in the list
+* This inculdes unregistered labels, that were previously not shown!
 
 ### Note for Webshop
 * query might take some time...
 
 ### Note for ERP
 * might require an index on Sequencing Label.contact to improve performance
+
+## Get Label Status
+`microsynth.microsynth.webshop.register_labels` **GET**
+### Parameters
+{
+    "labels": [
+        {
+            "item": "6030",
+            "barcode": "MY00043"
+        },
+        {
+            "item": "6030",
+            "barcode": "MY00047"
+        }
+    ]
+}
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "labels": [
+            {
+                "item": "6030",
+                "barcode": "MY00042",
+                "status": "unused",
+                "registered": true,
+                "contact": "215856",
+                "registered_to": "215856"
+            },
+            {
+                "item": "6030",
+                "barcode": "MY00043",
+                "status": "unused",
+                "registered": true,
+                "contact": "215856",
+                "registered_to": "215856"
+            }
+        ]
+    }
+}
+```
+
+### Note
+* Item of label is optional but recommended if available
+
+### ERP Behavior
+* check uniqueness of label: throw an error if multiple Labels with the barcode are found .
 
 ## Register labels
 `microsynth.microsynth.webshop.register_labels` **POST**
@@ -59,7 +110,7 @@
     "barcode_end_range": "4896350"
 }
 ```
-#### Option 2
+#### Option 2 &rarr; likely not used by webshop
 ```
 {
     "registered_to": "215856",
@@ -77,7 +128,7 @@
     ]
 }
 ```
-#### Option 3
+#### Option 3 &rarr; do not implement in ERP
 ```
 {
     "labels": [
@@ -126,6 +177,9 @@
 }
 ```
 ### Behavior ERP
+* Option 1 is favorerd
+* Item Code is likely missing
+* Status is unknown and must be checked by ERP
 * Check label range
    * barcode_start_range must be smaller that barcode_end_range
    * barcode_start_range and barcode_end_range must be in the `Label Range` for the given Item
@@ -142,7 +196,7 @@
 (only valid if `Sequencing Label.registered_to` matches with the specified webshop user/registered_to of the request)
 ### Parameters
 
-#### Option 1
+#### Option 1 &rarr; favored
 ```
 {
     "registered_to": "215856",
