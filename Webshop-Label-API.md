@@ -140,7 +140,7 @@
 `microsynth.microsynth.webshop.register_labels` **POST**
 ### Parameters
 
-#### Option 1
+#### Option 1 &rarr; will be implemented
 ```
 {
     "registered_to": "215856",
@@ -149,7 +149,7 @@
     "barcode_end_range": "4896350"
 }
 ```
-#### Option 2 &rarr; likely not used by webshop
+#### Option 2 &rarr; will not be implemented
 ```
 {
     "registered_to": "215856",
@@ -194,22 +194,18 @@
     "message": {
         "success": true,
         "message": "OK",
-        "labels": [
+        "ranges": [
             {
-                "item": "6030",
-                "barcode": "MY00042",
-                "status": "unused",
-                "registered": true,
-                "contact": "215856",
-                "registered_to": "215856"
+                "registered_to": "215856",
+                "item": "3000",
+                "barcode_start_range": "4896301",
+                "barcode_end_range": "4896350"
             },
             {
-                "item": "6030",
-                "barcode": "MY00043",
-                "status": "unused",
-                "registered": true,
-                "contact": "215856",
-                "registered_to": "215856"
+                "registered_to": "215856",
+                "item": "3000",
+                "barcode_start_range": "4896401",
+                "barcode_end_range": "4896450"
             }
         ]
     }
@@ -220,12 +216,17 @@
 * Item Code is likely missing
 * Status is unknown and must be checked by ERP
 * Check label range
-   * barcode_start_range must be smaller that barcode_end_range
+   * barcode_start_range must be smaller or equal than barcode_end_range
    * barcode_start_range and barcode_end_range must be in the `Label Range` for the given Item
    * if not valid: throw an error and do not change anything
 * Check labels
-    * if `Sequencing Label.status` <> `unused`: throw an error
-    * if `Sequencing Label.registered` or `Sequencing Label.registered_to` <> "": throw an error
+    * if `Sequencing Label.status` <> `unused`: 
+        * do not change the affected Sequencing Label
+        * return a message "Some labels were not registered because they were already used."
+        * Return label ranges, multiple if there were used labels in the requested range
+    * if `Sequencing Label.registered` or `Sequencing Label.registered_to` <> "":
+        * do not change the affected Sequencing Label
+        * return a message "Some labels were not registered because they were already registered."
 
 ### Important Note
 * If a label was registered in the webshop, the information is not transfered to the ERP. Requires data migration of the registration.
@@ -244,7 +245,7 @@
     "barcode_end_range": "4896350"
 }
 ```
-#### Option 2
+#### Option 2 &rarr; will not be implemented
 ```
 {
     "registered_to": "215856",
@@ -290,32 +291,14 @@
 {
     "message": {
         "success": true,
-        "message": "OK",
-        "labels": [
-            {
-                "item": "6030",
-                "barcode": "MY00042",
-                "status": "unused",
-                "registered": false,
-                "contact": "215856",
-                "registered_to": null
-            },
-            {
-                "item": "6030",
-                "barcode": "MY00043",
-                "status": "unused",
-                "registered": false,
-                "contact": "215856",
-                "registered_to": null
-            }
-        ]
+        "message": "OK"
     }
 }
 ```
 
 ### Behavior ERP
 * Check label range
-   * barcode_start_range must be smaller that barcode_end_range
+   * barcode_start_range must be smaller than or equal barcode_end_range
    * barcode_start_range and barcode_end_range must be in the `Label Range` for the given Item
    * if not valid: throw an error and do not change anything
 * Check that the Sequencing Labels are actually registered to the given contact
@@ -476,3 +459,4 @@
 * Label Management
     * query label ranges with `get_registered_label_ranges`
     * join obtained ranges with ranges in the webshop database
+    * register and unregister with `register_labels` and `unregister_labels`, respectively.
