@@ -474,4 +474,5 @@
     * Send `cancel_order` request
     
 * Label Management
-    * 
+    * query label ranges with `get_registered_label_ranges`
+    * join obtained ranges with ranges in the webshop database
