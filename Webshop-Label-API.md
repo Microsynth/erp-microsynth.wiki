@@ -99,6 +99,43 @@
 ### ERP Behavior
 * check uniqueness of label: throw an error if multiple Labels with the barcode are found .
 
+## Get registered label ranges
+`microsynth.microsynth.webshop.get_registered_label_ranges` **GET**
+### Parameters
+```
+{
+    "contacts": [ "215856", "237365" ],
+}
+```
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "ranges": [
+            {
+                "registered_to": "215856",
+                "item": "3000",
+                "barcode_start_range": "4896301",
+                "barcode_end_range": "4896350"
+            },
+            {
+                "registered_to": "215856",
+                "item": "6030",
+                "barcode_start_range": "MY00001",
+                "barcode_end_range": "MY00100"
+            }
+        ]
+    }
+}
+```
+
+### Behavior ERP
+* Return only Sequencing Labels with status `unused`
+* Only list Sequencing Labels that are registered to a contact in the list.
+
+
 ## Register labels
 `microsynth.microsynth.webshop.register_labels` **POST**
 ### Parameters
@@ -108,7 +145,7 @@
 {
     "registered_to": "215856",
     "item": "3000",
-    "barcode_start_range": "4896301"
+    "barcode_start_range": "4896301",
     "barcode_end_range": "4896350"
 }
 ```
@@ -203,7 +240,7 @@
 {
     "registered_to": "215856",
     "item": "3000",
-    "barcode_start_range": "4896301"
+    "barcode_start_range": "4896301",
     "barcode_end_range": "4896350"
 }
 ```
@@ -435,3 +472,6 @@
     * if all labels are in status `submitted` allow to cancel the order
     * Show dialog with order and a confirmation
     * Send `cancel_order` request
+    
+* Label Management
+    * 
