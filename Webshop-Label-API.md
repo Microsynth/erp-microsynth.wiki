@@ -139,8 +139,6 @@
 ## Register labels
 `microsynth.microsynth.webshop.register_labels` **POST**
 ### Parameters
-
-#### Option 1 &rarr; will be implemented
 ```
 {
     "registered_to": "215856",
@@ -149,45 +147,7 @@
     "barcode_end_range": "4896350"
 }
 ```
-#### Option 2 &rarr; will not be implemented
-```
-{
-    "registered_to": "215856",
-    "labels": [
-        {
-            "item": "6030",
-            "barcode": "MY00042",
-            "status": "unused"
-        },
-        {
-            "item": "6030",
-            "barcode": "MY00043",
-            "status": "unused"
-        }
-    ]
-}
-```
-#### Option 3 &rarr; do not implement in ERP
-```
-{
-    "labels": [
-        {
-            "item": "6030",
-            "barcode": "MY00042",
-            "status": "unused",
-            "registered": true,
-            "registered_to": "215856"
-        },
-        {
-            "item": "6030",
-            "barcode": "MY00043",
-            "status": "unused",
-            "registered": true,
-            "registered_to": "215856"
-        }
-    ]
-}
-```
+
 ### Response
 ```
 {
@@ -235,54 +195,12 @@
 `microsynth.microsynth.webshop.unregister_labels` **POST**
 (only valid if `Sequencing Label.registered_to` matches with the specified webshop user/registered_to of the request)
 ### Parameters
-
-#### Option 1 &rarr; favored
 ```
 {
     "registered_to": "215856",
     "item": "3000",
     "barcode_start_range": "4896301",
     "barcode_end_range": "4896350"
-}
-```
-#### Option 2 &rarr; will not be implemented
-```
-{
-    "registered_to": "215856",
-    "labels": [
-        {
-            "item": "6030",
-            "barcode": "MY00042",
-            "status": "unused"
-        },
-        {
-            "item": "6030",
-            "barcode": "MY00043",
-            "status": "unused"
-        }
-    ]
-}
-```
-#### Option 3 &rarr; NOT AVAILABLE
-* This option will not be implemented because the registered_to user cannot be validated in the ERP!
-```
-{
-    "labels": [
-        {
-            "item": "6030",
-            "barcode": "MY00042",
-            "status": "unused",
-            "registered": false,
-            "registered_to": null
-        },
-        {
-            "item": "6030",
-            "barcode": "MY00043",
-            "status": "unused",
-            "registered": false,
-            "registered_to": null
-        }
-    ]
 }
 ```
 
