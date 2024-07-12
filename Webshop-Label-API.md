@@ -331,6 +331,8 @@
 * Check labels
     * if `Sequencing Label.status` <> `unused`: throw an error
     * if `Sequencing Label.registered` and `Sequencing Label.registered_to` <> contact of request: throw an error
+* Do not change label status of any label if there is any label in the request with `Sequencing Label.status` <> `unused` or a Sequencing Label is missing in the ERP
+
 ### Note for webshop
 * For registered labels, the webshop user that has registered the label must be provided as contact.
 
@@ -413,3 +415,23 @@
 
 ## Additional requirements
 * ensure that registered labels can only be used by a contact of the webshop user group
+
+
+## Webshop process
+* User starts Mycoplasma page
+* Webshop request labels with `get_unused_labels`
+* Labels are shown in dropdown
+* User enters unknown Label
+* Unknown labels are collected and the Server checks the statsu with `get_label_status`
+* Maybe error message
+* Cart page
+* Submit order: 
+    1. Submit ERP Sales Order with `place_order`
+    2. Server locks labels with `set_label_submitted`
+
+* Webshop History
+    * Button "Status" in column "Status" 
+    * check labels with `get_label_status` 
+    * if all labels are in status `submitted` allow to cancel the order
+    * Show dialog with order and a confirmation
+    * Send `cancel_order` request
