@@ -51,6 +51,7 @@
 ## Get Label Status
 `microsynth.microsynth.webshop.register_labels` **GET**
 ### Parameters
+```
 {
     "labels": [
         {
@@ -63,6 +64,7 @@
         }
     ]
 }
+```
 ### Response
 ```
 {
