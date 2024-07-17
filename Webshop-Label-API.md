@@ -49,7 +49,7 @@
 * might require an index on Sequencing Label.contact to improve performance
 
 ## Get Label Status
-`microsynth.microsynth.webshop.register_labels` **GET**
+`microsynth.microsynth.webshop.get_label_status` **GET**
 ### Parameters
 ```
 {
@@ -97,7 +97,7 @@
 * Item of label is optional but recommended if available
 
 ### ERP Behavior
-* check uniqueness of label: throw an error if multiple Labels with the barcode are found .
+* check uniqueness of label: throw an error if multiple Labels with the barcode are found.
 
 ## Get registered label ranges
 `microsynth.microsynth.webshop.get_registered_label_ranges` **GET**
@@ -172,9 +172,8 @@
 }
 ```
 ### Behavior ERP
-* Option 1 is favorerd
 * Item Code is likely missing
-* Status is unknown and must be checked by ERP
+* Status is unknown and must be checked by ERP (see below)
 * Check label range
    * barcode_start_range must be smaller or equal than barcode_end_range
    * barcode_start_range and barcode_end_range must be in the `Label Range` for the given Item
@@ -187,6 +186,7 @@
     * if `Sequencing Label.registered` or `Sequencing Label.registered_to` <> "":
         * do not change the affected Sequencing Label
         * return a message "Some labels were not registered because they were already registered."
+        * Return label ranges, multiple if there were registered labels in the requested range
 
 ### Important Note
 * If a label was registered in the webshop, the information is not transfered to the ERP. Requires data migration of the registration.
@@ -278,6 +278,23 @@
 `microsynth.microsynth.webshop.set_label_unused` **POST**
 (only valid for status `submitted` &rarr; `unused`)
 ### Parameters
+```
+{
+    "contact": "215856",
+    "labels": [
+        {
+            "item": "6030",
+            "barcode": "MY00042",
+            "status": "unused"
+        },
+        {
+            "item": "6030",
+            "barcode": "MY00043",
+            "status": "unused"
+        }
+    ]
+}
+```
 ### Response
 ```
 {
@@ -303,7 +320,7 @@
 * Check that the Sequencing Labels are NOT used on Sales Order.samples of Sales Orders with DocStatus <= 1: otherwise throw an error
 * Only if Sales Order.docstatus = 2: Labels can be reset
 * Check labels
-    * if `Sequencing Label.status` <> `unused`: throw an error
+    * if `Sequencing Label.status` <> `submitted`: throw an error
 * The `Sequencing Label.sales_order` is the order from ordering the labels. Do not consider this entry.
 
 ### Important Note for Webshop
