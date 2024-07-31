@@ -37,8 +37,8 @@
 
 ### Behavior ERP
 * Return only Sequencing Labels with status `unused`
-* Only List Sequencing Labels that are either unregistered and have a matching contact or 
-  Sequencing Labels that are registered to a contact in the list.
+* Only List Sequencing Labels that are ~~either unregistered and have a matching contact or 
+  Sequencing Labels that are~~ registered to a contact in the list.
 * Exclude Sequencing Labels that are registered to a Contact not provided in the list
 * This inculdes unregistered labels, that were previously not shown!
 
