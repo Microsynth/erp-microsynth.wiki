@@ -55,7 +55,7 @@
                 "analysis_date": "2024-07-10 12:02:30",
                 "analysis_method": "Mycoplasma detection by Real-Time PCR. The analysis was done on a ... Real-Time PCR Detection System (Bio-Rad) and the resulting data were analyzed with ... software.",
                 "analysis_result": "This is the HTML result string.",
-                "analysis_deviations":"There were no deviations from the standard analysis process.",
+                "analysis_deviations": "There were no deviations from the standard analysis process.",
                 "comment": "This is a sample specific HTML comment."
             },
             {
@@ -65,7 +65,7 @@
                 "analysis_date": "2024-07-10 12:02:30",
                 "analysis_method": "Description of the Analysis Method as HTML string",
                 "analysis_result": "This is the HTML result string.",
-                "analysis_deviations":"There were no deviations from the standard analysis process.",
+                "analysis_deviations": "There were no deviations from the standard analysis process.",
                 "comment": "This is a sample specific HTML comment."
             }
         ],
