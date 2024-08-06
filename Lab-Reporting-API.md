@@ -65,6 +65,7 @@
                 "analysis_date": "2024-07-10 12:02:30",
                 "analysis_method": "Description of the Analysis Method as HTML string",
                 "analysis_result": "This is the HTML result string.",
+                "analysis_deviations":"There were no deviations from the standard analysis process.",
                 "comment": "This is a sample specific HTML comment."
             }
         ],
