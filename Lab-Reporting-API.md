@@ -110,7 +110,7 @@
 ```
 
 ## Set Sample Labels Processed
-/api/method/microsynth.microsynth.lab_reporting.setSampleLabelsProcessed() POST
+/api/method/microsynth.microsynth.lab_reporting.set_sample_labels_processed() POST
 ### Parameters 
 ```
 {
