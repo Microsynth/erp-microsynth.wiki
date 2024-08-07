@@ -108,3 +108,27 @@
     }
 }
 ```
+
+## Set Sample Labels Processed
+/api/method/microsynth.microsynth.lab_reporting.setSampleLabelsProcessed() POST
+### Parameters 
+```
+{
+    "samples":  [ "SAMPLE204574", "SAMPLE204575" ]
+}
+```
+
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+    }
+}
+```
+
+### Behavior
+* Look up the given Samples
+* Find their Sequencing Label ("Barcode Label")
+* Set the status of the Sequencing Label to `processed`
