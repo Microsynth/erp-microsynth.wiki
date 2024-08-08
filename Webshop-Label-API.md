@@ -99,6 +99,53 @@
 ### ERP Behavior
 * check uniqueness of label: throw an error if multiple Labels with the barcode are found.
 
+## Get label ranges
+`microsynth.microsynth.webshop.get_label_ranges` **GET**
+
+### Parameters
+* None
+
+### Respones
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "ranges": [
+            {
+                "item": "3000",
+                "prefix": null,
+                "barcode_start_range": 90000001,
+                "barcode_end_range": 99999999
+            },
+            {
+                "item": "3200",
+                "prefix": null,
+                "barcode_start_range": 10000001,
+                "barcode_end_range": 10500000
+            },
+            {
+                "item": "3200",
+                "prefix": null,
+                "barcode_start_range": 10560001,
+                "barcode_end_range": 19000000
+            },
+            {
+                "item": "6030",
+                "prefix": "MY",
+                "barcode_start_range": 1,
+                "barcode_end_range": 10000
+            }
+        ]
+    }
+}
+```
+
+### Behavior ERP
+* Return the Label Range setting data
+* Split `Label Range.range` into the individual ranges (separated by `,`) and return an entry for each range
+
+
 ## Get registered label ranges
 `microsynth.microsynth.webshop.get_registered_label_ranges` **GET**
 ### Parameters
