@@ -68,36 +68,85 @@
 ### Response
 ```
 {
-    "message": {
-        "success": true,
-        "message": "OK",
-        "labels": [
-            {
+                
+    "success": true,
+    "messages": [
+        {
+            "query": {
                 "item": "6030",
-                "barcode": "MY00042",
+                "barcode": "MY00043"
+            },
+            "label": null,
+            "message": "Label 'MY00043' does not exist."
+        },
+        {
+            "query": {
+                "item": "6030",
+                "barcode": "MY00047"
+            },
+            "label": {
+                "item": "6030",
+                "barcode": "MY00047",
                 "status": "unused",
                 "registered": true,
                 "contact": "215856",
                 "registered_to": "215856"
             },
-            {
+            "message": "OK"
+        },
+        {
+            "query": {
                 "item": "6030",
-                "barcode": "MY00043",
-                "status": "unused",
+                "barcode": "MY00049"
+            },
+            "label": {
+                "item": "6030",
+                "barcode": "MY00049",
+                "status": "submitted",
                 "registered": true,
                 "contact": "215856",
                 "registered_to": "215856"
-            }
-        ]
-    }
+            },
+            "message": "OK"
+        },
+        {
+            "query": {
+                "item": "9999",
+                "barcode": "MY00050"
+            },
+            "label": null,
+            "message": "Label 'MY00050' does not exist."
+        },
+        {
+            "query": {
+                "item": null,
+                "barcode": "MY00051"
+            },
+            "label": null,
+            "message": "Label 'MY00051' does not exist."
+        },
+        {
+            "query": {
+                "item": "6030",
+                "barcode": "MY00052"
+            },
+            "label": null,
+            "message": "Label 'MY00052' is not valid. Please contact the Microsynth support."
+        }
+    ]
 }
 ```
 
 ### Note
-* Item of label is optional but recommended if available
+* Item of label is mandatory
 
 ### ERP Behavior
-* check uniqueness of label: throw an error if multiple Labels with the barcode are found.
+* check uniqueness of label. If there is more than 1 label:
+    * Log an error
+    * return message: `Label 'MY00052' is not valid. Please contact the Microsynth support.`
+* In case of an exception:
+    * log an error
+    * return `{'success': False, 'message': err, 'labels': None}`
 
 ## Get label ranges
 `microsynth.microsynth.webshop.get_label_ranges` **GET**
