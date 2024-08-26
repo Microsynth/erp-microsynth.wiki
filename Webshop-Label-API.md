@@ -146,7 +146,7 @@
     * return message: `Label 'MY00052' is not valid. Please contact the Microsynth support.`
 * In case of an exception:
     * log an error
-    * return `{'success': False, 'message': err, 'labels': None}`
+    * return `{'success': False, 'messages': [{'query': None, 'label': None, 'message': err}]}`
 
 ## Get label ranges
 `microsynth.microsynth.webshop.get_label_ranges` **GET**
