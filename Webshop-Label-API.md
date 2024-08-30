@@ -342,18 +342,20 @@
 ```
 {
     "message": {
-        "success": true,
-        "message": "OK",
+        "success": false,
+        "message": "There was at least one label that could not be set to status submitted. Please check the label messages.",
         "labels": [
             {
                 "item": "6030",
                 "barcode": "MY00042",
-                "status": "submitted"
+                "status": "submitted",
+                "message": "OK"
             },
             {
                 "item": "6030",
                 "barcode": "MY00043",
-                "status": "submitted"
+                "status": "submitted",
+                "message": "The label has not status unused in the ERP."
             }
         ]
     }
@@ -362,12 +364,14 @@
 
 ### Behavior ERP
 * Check labels
-    * if `Sequencing Label.status` <> `unused`: throw an error
-    * if `Sequencing Label.registered` and `Sequencing Label.registered_to` <> contact of request: throw an error
-* Do not change label status of any label if there is any label in the request with `Sequencing Label.status` <> `unused` or a Sequencing Label is missing in the ERP
+    * if `Sequencing Label.status` <> `unused`: <del>throw an error</del> Skip this label and return a respective label message.
+    * <del>if `Sequencing Label.registered` and `Sequencing Label.registered_to` <> contact of request: throw an error</del>
+* <del>Do not change label status of any label if there is any label in the request with `Sequencing Label.status` <> `unused` or a Sequencing Label is missing in the ERP</del>
+* Try to submit as many labels as possible, return `success: False` if at least one given label could not be submitted.
 
 ### Note for webshop
 * <del>For registered labels, the webshop user that has registered the label must be provided as contact.</del>
+* Write returned labels including their messages to logfile if `success: False`
 
 ## Set label status unused
 `microsynth.microsynth.webshop.set_label_unused` **POST**
