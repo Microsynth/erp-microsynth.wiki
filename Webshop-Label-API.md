@@ -324,7 +324,6 @@
 ### Parameters
 ```
 {
-    "contact": "215856",
     "labels": [
         {
             "item": "6030",
@@ -368,7 +367,7 @@
 * Do not change label status of any label if there is any label in the request with `Sequencing Label.status` <> `unused` or a Sequencing Label is missing in the ERP
 
 ### Note for webshop
-* For registered labels, the webshop user that has registered the label must be provided as contact.
+* <del>For registered labels, the webshop user that has registered the label must be provided as contact.</del>
 
 ## Set label status unused
 `microsynth.microsynth.webshop.set_label_unused` **POST**
@@ -376,7 +375,6 @@
 ### Parameters
 ```
 {
-    "contact": "215856",
     "labels": [
         {
             "item": "6030",
