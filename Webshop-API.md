@@ -90,7 +90,8 @@ microsynth.microsynth.webshop.register_user POST
             "receive_updates_per_email": 0,
             "punchout_identifier": "my_punchout_id",
             "newsletter_registration_state": "unknown",
-            "newsletter_registration_date": "0001-01-01T00:00:00"
+            "newsletter_registration_date": "0001-01-01T00:00:00",
+            "source": "Webshop"
         },
         "invoice_contact": {
             "name": "840004",
@@ -104,7 +105,8 @@ microsynth.microsynth.webshop.register_user POST
             "group_leader": null,
             "salutation": null,
             "title": null,
-            "room": "inv_room"
+            "room": "inv_room",
+            "source": "Webshop"            
         },
         "addresses": [
             {
@@ -118,7 +120,8 @@ microsynth.microsynth.webshop.register_user POST
                 "city": "del_town",
                 "country": "Switzerland",
                 "is_shipping_address": 1,
-                "is_primary_address": 0
+                "is_primary_address": 0,
+                "source": "Webshop"
             },
             {
                 "name": "840004",
@@ -132,7 +135,8 @@ microsynth.microsynth.webshop.register_user POST
                 "country": "Switzerland",
                 "email": null,
                 "is_shipping_address": 0,
-                "is_primary_address": 1
+                "is_primary_address": 1,
+                "source": "Webshop"
             }
         ]
     }
@@ -234,7 +238,8 @@ microsynth.microsynth.webshop.create_update_contact POST
         "punchout_identifier": "myPunchoutIdentifier",
         "newsletter_registration_state": "pending",
         "newsletter_registration_date": "2023-01-05T00:04:32.657",
-        "newsletter_unregistration_date": "06.01.2023 10:50:42"
+        "newsletter_unregistration_date": "06.01.2023 10:50:42",
+        "source": "Webshop"
     }
 }
 ```
@@ -261,7 +266,8 @@ microsynth.microsynth.webshop.create_update_address POST
         "address_line1": "Bahnhofstrasse 12",
         "pincode": "8400",
         "city": "Winterthur",
-        "country": "ch"
+        "country": "ch",
+        "source": "Webshop"
     }
 }
 ```
