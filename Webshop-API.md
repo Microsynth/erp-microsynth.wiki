@@ -444,6 +444,7 @@ microsynth.microsynth.webshop.request_quote() POST
         "contact": "<pers_id>",
         "delivery_address": "<pers_id>",
         "invoice_address": "<pers_id>",
+        "warnings": "No items for HPLC in GEN Scale",
         "oligos": [
             {
                 "name": "oligo1",
