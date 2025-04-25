@@ -916,3 +916,221 @@ microsynth.microsynth.webshop.create_payment() POST
     }
 }
 ```
+
+## Get webshop addresses
+microsynth.microsynth.webshop.get_webshop_addresses()   GET
+### Request
+```
+{
+    "webshop_account": "215856"
+}
+```
+### Response
+```
+{
+    "success": true,
+    "message": "OK",
+    "webshop_account": "215856",
+    "webshop_addresses": [
+        {
+            "customer": {
+                "name": "8003",
+                "customer_name": "Microsynth AG",
+                "tax_id": "CHE-107.542.107"
+            },
+            "contact": {
+                "name": "215856",
+                "first_name": "Rolf",
+                "last_name": "Suter",
+                "salutation": "Herr",
+                "title": null,
+                "institute": "Test Institute",
+                "department": "IT Applications",
+                "room": "My office",
+                "status": "Passive",
+                "source": null,
+                "email": "rolf.suter@microsynth.ch",
+                "address": "215856",
+                "customer": "8003"
+            },
+            "address": {
+                "name": "215856",
+                "address_type": "Shipping",
+                "overwrite_company": null,
+                "address_line1": "Schützenstrasse 15",
+                "address_line2": null,
+                "pincode": "9436",
+                "city": "Balgach",
+                "country": "Switzerland",
+                "geo_lat": 47.4003661,
+                "geo_long": 9.606526
+            },
+            "is_default_shipping": 1,
+            "is_default_billing": 0
+        },
+        {
+            "customer": {
+                "name": "8003",
+                "customer_name": "Microsynth AG",
+                "tax_id": "CHE-107.542.107"
+            },
+            "contact": {
+                "name": "71921",
+                "first_name": "-",
+                "last_name": null,
+                "salutation": null,
+                "title": null,
+                "institute": null,
+                "department": null,
+                "room": null,
+                "status": "Passive",
+                "source": null,
+                "email": "d.schmidheini@microsynth.ch",
+                "address": "71921",
+                "customer": "8003"
+            },
+            "address": {
+                "name": "71921",
+                "address_type": "Billing",
+                "overwrite_company": null,
+                "address_line1": "Schützenstrasse 15",
+                "address_line2": null,
+                "pincode": "9436",
+                "city": "Balgach",
+                "country": "Switzerland",
+                "geo_lat": 0.0,
+                "geo_long": 0.0
+            },
+            "is_default_shipping": 0,
+            "is_default_billing": 1
+        }
+    ]
+}
+```
+
+## Create a webshop address
+microsynth.microsynth.webshop.create_webshop_address()  POST
+### Request
+```
+{
+    "webshop_account": "215856",
+    "webshop_address": {
+        "customer": {
+            "name": "8003",
+            "customer_name": "Microsynth AG",
+            "tax_id": "CHE-107.542.107"
+        },
+        "contact": {
+            "name": "215856",
+            "first_name": "Rolf",
+            "last_name": "Suter",
+            "salutation": "Herr",
+            "title": null,
+            "institute": "Test Institute",
+            "department": "IT Applications",
+            "room": "My office :-X",
+            "status": "Passive",
+            "source": null,
+            "email": "rolf.suter@microsynth.ch",
+            "address": "215856",
+            "customer": "8003"
+        },
+        "address": {
+            "name": "215856",
+            "address_type": "Shipping",
+            "overwrite_company": null,
+            "address_line1": "Schützenstrasse 15",
+            "address_line2": null,
+            "pincode": "9436",
+            "city": "Balgach",
+            "country": "Switzerland",
+            "geo_lat": 47.4003661,
+            "geo_long": 9.606526
+        },
+        "is_default_shipping": 1,
+        "is_default_billing": 0
+    }
+}
+```
+### Response
+```
+{
+    "success": true,
+    "message": "OK",
+    "webshop_account": "215856",
+    "webshop_addresses": [ { "customer": { "name": "8003", "customer_name": "Microsynth AG", "tax_id": "CHE-107.542.107" }, "contact": { "name": "215856", "first_name": "Rolf", "last_name": "Suter", "salutation": "Herr", "title": null, "institute": "Test Institute", "department": "IT Applications", "room": "My office", "status": "Passive", "source": null, "email": "rolf.suter@microsynth.ch", "address": "215856", "customer": "8003" }, "address": { "name": "215856", "address_type": "Shipping", "overwrite_company": null, "address_line1": "Schützenstrasse 15", "address_line2": null, "pincode": "9436", "city": "Balgach", "country": "Switzerland", "geo_lat": 47.4003661, "geo_long": 9.606526 }, "is_default_shipping": 1, "is_default_billing": 0 }, { "customer": { "name": "8003", "customer_name": "Microsynth AG", "tax_id": "CHE-107.542.107" }, "contact": { "name": "71921", "first_name": "-", "last_name": null, "salutation": null, "title": null, "institute": null, "department": null, "room": null, "status": "Passive", "source": null, "email": "d.schmidheini@microsynth.ch", "address": "71921", "customer": "8003" }, "address": { "name": "71921", "address_type": "Billing", "overwrite_company": null, "address_line1": "Schützenstrasse 15", "address_line2": null, "pincode": "9436", "city": "Balgach", "country": "Switzerland", "geo_lat": 0.0, "geo_long": 0.0 }, "is_default_shipping": 0, "is_default_billing": 1 } ]
+}
+```
+
+## Update a webshop address
+microsynth.microsynth.webshop.update_webshop_address()  POST
+### Request
+```
+{
+    "webshop_account": "215856",
+    "webshop_address": {
+        "customer": {
+            "name": "8003",
+            "customer_name": "Microsynth AG",
+            "tax_id": "CHE-107.542.107"
+        },
+        "contact": {
+            "name": "215856",
+            "first_name": "Rolf",
+            "last_name": "Suter",
+            "salutation": "Herr",
+            "title": null,
+            "institute": "Test Institute",
+            "department": "IT Applications",
+            "room": "My office :-X",
+            "status": "Passive",
+            "source": null,
+            "email": "rolf.suter@microsynth.ch",
+            "address": "215856",
+            "customer": "8003"
+        },
+        "address": {
+            "name": "215856",
+            "address_type": "Shipping",
+            "overwrite_company": null,
+            "address_line1": "Schützenstrasse 15",
+            "address_line2": null,
+            "pincode": "9436",
+            "city": "Balgach",
+            "country": "Switzerland",
+            "geo_lat": 47.4003661,
+            "geo_long": 9.606526
+        },
+        "is_default_shipping": 1,
+        "is_default_billing": 0
+    }
+}
+```
+### Response
+```
+{
+    "success": true,
+    "message": "OK",
+    "webshop_account": "215856",
+    "webshop_addresses": [ { "customer": { "name": "8003", "customer_name": "Microsynth AG", "tax_id": "CHE-107.542.107" }, "contact": { "name": "215856", "first_name": "Rolf", "last_name": "Suter", "salutation": "Herr", "title": null, "institute": "Test Institute", "department": "IT Applications", "room": "My office", "status": "Passive", "source": null, "email": "rolf.suter@microsynth.ch", "address": "215856", "customer": "8003" }, "address": { "name": "215856", "address_type": "Shipping", "overwrite_company": null, "address_line1": "Schützenstrasse 15", "address_line2": null, "pincode": "9436", "city": "Balgach", "country": "Switzerland", "geo_lat": 47.4003661, "geo_long": 9.606526 }, "is_default_shipping": 1, "is_default_billing": 0 }, { "customer": { "name": "8003", "customer_name": "Microsynth AG", "tax_id": "CHE-107.542.107" }, "contact": { "name": "71921", "first_name": "-", "last_name": null, "salutation": null, "title": null, "institute": null, "department": null, "room": null, "status": "Passive", "source": null, "email": "d.schmidheini@microsynth.ch", "address": "71921", "customer": "8003" }, "address": { "name": "71921", "address_type": "Billing", "overwrite_company": null, "address_line1": "Schützenstrasse 15", "address_line2": null, "pincode": "9436", "city": "Balgach", "country": "Switzerland", "geo_lat": 0.0, "geo_long": 0.0 }, "is_default_shipping": 0, "is_default_billing": 1 } ]
+}
+```
+
+## Delete a webshop address
+microsynth.microsynth.webshop.delete_webshop_address()  POST
+### Request
+```
+{
+    "webshop_account": "215856",
+    "contact_id": "242424"
+}
+```
+### Response
+```
+{
+    "success": true,
+    "message": "OK",
+    "webshop_account": "215856",
+    "webshop_addresses": [ { "customer": { "name": "8003", "customer_name": "Microsynth AG", "tax_id": "CHE-107.542.107" }, "contact": { "name": "215856", "first_name": "Rolf", "last_name": "Suter", "salutation": "Herr", "title": null, "institute": "Test Institute", "department": "IT Applications", "room": "My office", "status": "Passive", "source": null, "email": "rolf.suter@microsynth.ch", "address": "215856", "customer": "8003" }, "address": { "name": "215856", "address_type": "Shipping", "overwrite_company": null, "address_line1": "Schützenstrasse 15", "address_line2": null, "pincode": "9436", "city": "Balgach", "country": "Switzerland", "geo_lat": 47.4003661, "geo_long": 9.606526 }, "is_default_shipping": 1, "is_default_billing": 0 }, { "customer": { "name": "8003", "customer_name": "Microsynth AG", "tax_id": "CHE-107.542.107" }, "contact": { "name": "71921", "first_name": "-", "last_name": null, "salutation": null, "title": null, "institute": null, "department": null, "room": null, "status": "Passive", "source": null, "email": "d.schmidheini@microsynth.ch", "address": "71921", "customer": "8003" }, "address": { "name": "71921", "address_type": "Billing", "overwrite_company": null, "address_line1": "Schützenstrasse 15", "address_line2": null, "pincode": "9436", "city": "Balgach", "country": "Switzerland", "geo_lat": 0.0, "geo_long": 0.0 }, "is_default_shipping": 0, "is_default_billing": 1 } ]
+}
+```
