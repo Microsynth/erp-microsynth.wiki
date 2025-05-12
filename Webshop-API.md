@@ -953,7 +953,6 @@ microsynth.microsynth.webshop.get_webshop_addresses()   GET
                 "phone": "+41 71 721 00 00",
                 "status": "Passive",
                 "source": null,
-                                                    
                 "address": "215856",
                 "customer": "8003"
             },
@@ -993,7 +992,6 @@ microsynth.microsynth.webshop.get_webshop_addresses()   GET
                 "phone": "+41 071 722 83 33",
                 "status": "Passive",
                 "source": null,
-                                                       
                 "address": "71921",
                 "customer": "8003"
             },
