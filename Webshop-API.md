@@ -239,7 +239,8 @@ microsynth.microsynth.webshop.create_update_contact POST
         "newsletter_registration_state": "pending",
         "newsletter_registration_date": "2023-01-05T00:04:32.657",
         "newsletter_unregistration_date": "06.01.2023 10:50:42",
-        "source": "Webshop"
+        "source": "Webshop",
+        "has_webshop_account": true
     }
 }
 ```
