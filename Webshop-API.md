@@ -1144,3 +1144,145 @@ microsynth.microsynth.webshop.delete_webshop_address()  POST
         "webshop_addresses": [ { "customer": { "name": "8003", "customer_name": "Microsynth AG", "tax_id": "CHE-107.542.107" }, "contact": { "name": "215856", "first_name": "Rolf", "last_name": "Suter", "salutation": "Herr", "title": null, "institute": "Test Institute", "department": "IT Applications", "room": "My office", "group_leader": "me", "email": "rolf.suter@microsynth.ch", "email_cc": "rolf.suter@microsynth.ch", "phone": "+41 71 721 00 00", "status": "Passive", "source": null, "address": "215856", "customer": "8003" }, "address": { "name": "215856", "address_type": "Shipping", "overwrite_company": null, "address_line1": "Schützenstrasse 15", "address_line2": null, "pincode": "9436", "city": "Balgach", "country": "Switzerland", "geo_lat": 47.4003661, "geo_long": 9.606526 }, "is_default_shipping": 1, "is_default_billing": 0 }, { "customer": { "name": "8003", "customer_name": "Microsynth AG", "tax_id": "CHE-107.542.107" }, "contact": { "name": "71921", "first_name": "-", "last_name": null, "salutation": null, "title": null, "institute": null, "department": null, "room": null, "group_leader": null, "email": "d.schmidheini@microsynth.ch", "email_cc": "d.schmidheini@microsynth.ch", "phone": "+41 071 722 83 33", "status": "Passive", "source": null, "address": "71921", "customer": "8003" }, "address": { "name": "71921", "address_type": "Billing", "overwrite_company": null, "address_line1": "Schützenstrasse 15", "address_line2": null, "pincode": "9436", "city": "Balgach", "country": "Switzerland", "geo_lat": 0.0, "geo_long": 0.0 }, "is_default_shipping": 0, "is_default_billing": 1 } ]
 }
 ```
+
+## Get webshop account details for login
+microsynth.microsynth.webshop.get_account_details()  GET
+### Request
+```
+{
+    "webshop_account": "215856"
+}
+```
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "webshop_account": "215856",
+        "account_settings": {
+            "group_leader": "me",
+            "institute_key": "Ch_bal_01",
+            "invoicing_method": "Intercompany"
+        },
+        "shipping_items": {
+            "success": true,
+            "message": "OK",
+            "currency": "CHF",
+            "shipping_items": [
+                {
+                    "item": "1130",
+                    "item_name": "Internal Delivery",
+                    "qty": 1.0,
+                    "rate": 0.0,
+                    "threshold": 0.0,
+                    "preferred_express": 1
+                }
+            ]
+        },
+        "webshop_addresses": [
+            {
+                "customer": {
+                    "name": "8003",
+                    "customer_name": "Microsynth AG",
+                    "tax_id": "CHE-107.542.107"
+                },
+                "contact": {
+                    "name": "215856",
+                    "first_name": "Rolf",
+                    "last_name": "Suter",
+                    "salutation": "Herr",
+                    "title": null,
+                    "institute": "Test Institute",
+                    "department": "IT Applications",
+                    "room": "My office :-X",
+                    "email": "rolf.suter@microsynth.ch",
+                    "email_cc": "rolf.suter@microsynth.ch",
+                    "phone": "+41 71 726 15 51",
+                    "status": "Passive",
+                    "source": null,
+                    "address": null,
+                    "customer": "8003"
+                },
+                "address": null,
+                "is_default_shipping": true,
+                "is_default_billing": false
+            },
+            {
+                "customer": {
+                    "name": "8003",
+                    "customer_name": "Microsynth AG",
+                    "tax_id": "CHE-107.542.107"
+                },
+                "contact": {
+                    "name": "71921",
+                    "first_name": "-",
+                    "last_name": null,
+                    "salutation": null,
+                    "title": null,
+                    "institute": null,
+                    "department": null,
+                    "room": null,
+                    "email": "d.schmidheini@microsynth.ch",
+                    "email_cc": "d.schmidheini@microsynth.ch",
+                    "phone": "+41 071 722 83 33",
+                    "status": "Passive",
+                    "source": null,
+                    "address": "71921",
+                    "customer": "8003"
+                },
+                "address": {
+                    "name": "71921",
+                    "address_type": "Billing",
+                    "overwrite_company": null,
+                    "address_line1": "Schützenstrasse 15",
+                    "address_line2": null,
+                    "pincode": "9436",
+                    "city": "Balgach",
+                    "country": "Switzerland",
+                    "geo_lat": 0.0,
+                    "geo_long": null
+                },
+                "is_default_shipping": false,
+                "is_default_billing": true
+            }
+        ],
+        "webshop_services": [
+            "EasyRun",
+            "FullPlasmidSeq"
+        ]
+    }
+}
+```
+
+## Update webshop account settings
+microsynth.microsynth.webshop.update_account_settings()  POST
+### Request
+```
+{
+    "webshop_account": "215856",
+    "account_settings": {
+        "group_leader": "me",
+        "institute_key": "Ch_bal_01",
+        "invoicing_method": "Intercompany"
+    }
+}
+```
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "webshop_account": "215856",
+        "account_settings": {
+            "group_leader": "me",
+            "institute_key": "Ch_bal_01",
+            "invoicing_method": "Intercompany"
+        }
+    }
+}
+```
+### Notes
+* Throws an exception, if the invoicing method is not 'Email' or 'Post'
+* Throws an exception, if the institute_key should be changed
