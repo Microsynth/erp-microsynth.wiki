@@ -1284,5 +1284,5 @@ microsynth.microsynth.webshop.update_account_settings()  POST
 }
 ```
 ### Notes
-* Throws an exception, if the invoicing method is not 'Email' or 'Post'
+* Throws an exception, if the existing invoicing method or the new invoicing method is not 'Email' or 'Post'
 * Throws an exception, if the institute_key should be changed
