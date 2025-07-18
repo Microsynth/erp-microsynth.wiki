@@ -475,7 +475,7 @@
 * Webshop request labels with `get_unused_labels`
 * Labels are shown in dropdown
 * User enters unknown Label
-* Unknown labels are collected and the Server checks the statsu with `get_label_status`
+* Unknown labels are collected and the Server checks the status with `get_label_status`
 * Maybe error message
 * Cart page
 * Submit order: 
