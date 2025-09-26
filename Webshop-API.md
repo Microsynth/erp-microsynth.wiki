@@ -741,6 +741,7 @@ Note: use in the items (shipping items) the "rate" attribute to set the actual s
         "is_punchout": 0,
         "web_order_id": "12345",
         "po_no": "OrderRequest_1234",
+        "credit_accounts": ["CA-00001", "CA-00002"],
         "oligos": [
             {
                 "name": "oligo1",
