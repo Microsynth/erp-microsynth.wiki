@@ -19,15 +19,18 @@
                 "account_id": "Account-000001",
                 "name": "my oligo pot",
                 "description": "for cloning oligos",
+                "webshop_account": "215856",
                 "status": "Active",
                 "company": "Microsynth AG",
+                "customer": "801234",
                 "expiry_date": null,
                 "balance": "100.00",
                 "forecast_balance": "92.50",
                 "currency": "CHF",
                 "product_types": [
                     "Oligo"
-                ]
+                ],
+                "product_types_locked": true
             },
             {
                 "account_id": "Account-000002",
