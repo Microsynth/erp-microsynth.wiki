@@ -329,6 +329,10 @@
 
 ### Note
 * Create a Sales Invoice to deposit customer credits
+* Company, Currency and Customer are pulled from the Credit Account an transmitted over the API for validation
 * Credits will be available as soon as the payment of the Sales Invoice is received
 * ERP validates that the company, customer and currency matches the account currency
 * The description will be used to name the item. if not set (null) the standard text "Primers and Sequencing" will be shown on the Sales Invoice
+
+## Open Points
+* Include the customer in the Credit Account DTO?
