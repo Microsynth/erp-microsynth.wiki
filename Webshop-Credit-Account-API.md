@@ -298,3 +298,37 @@
     }
 }
 ```
+
+## Create a Sales Invoice to fill up a credit account
+
+`create_deposit_invoice`                **POST**
+
+### Request
+```
+{
+    "webshop_account": "215856",
+    "account_id": "CA-000003",
+    "amount": "1000.00",
+    "currency": "CHF",
+    "description": "Cloning Primers",
+    "company": "Microsynth AG",
+    "customer": "801234"
+}
+```
+
+### Response
+```
+{
+    "message": {
+        "success": true
+        "message": "OK",
+        "reference": "SI-BAL-250001234"
+    }    
+}
+```
+
+### Note
+* Create a Sales Invoice to deposit customer credits
+* Credits will be available as soon as the payment of the Sales Invoice is received
+* ERP validates that the company, customer and currency matches the account currency
+* The description will be used to name the item. if not set (null) the standard text "Primers and Sequencing" will be shown on the Sales Invoice
