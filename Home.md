@@ -6,3 +6,4 @@ Welcome to the erp-microsynth wiki!
 * [[Production API]]
 * [[Webshop API]]
 * [[Webshop Label API]]
+* [[Webshop Credit Account API]]
