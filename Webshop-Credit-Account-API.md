@@ -223,18 +223,19 @@
             "product_types": [
                 "Oligo"
             ]
-        },        
+        },
         "transactions": [
             {
                 "idx": 2,
                 "date": "2025-09-22",
                 "type": "Credit Note",
                 "reference": "SI-BAL-24041065",
-                "web_order_id":"4478414",
+                "status": "Paid",
+                "web_order_id": "4478414",
                 "currency": "CHF",
                 "amount": "-10.00",
                 "balance": "100.00",
-                "product_type": "Oligo"
+                "product_type": "Oligo",
                 "po_no": ""
             },
             {
@@ -242,11 +243,12 @@
                 "date": "2025-09-22",
                 "type": "",
                 "reference": "",
-                "web_order_id":"4478415",
+                "status": "Paid",
+                "web_order_id": "4478415",
                 "currency": "CHF",
                 "amount": "-10.00",
                 "balance": "90.00",
-                "product_type": "Oligo"
+                "product_type": "Oligo",
                 "po_no": ""
             },
             {
@@ -254,13 +256,14 @@
                 "date": "2025-01-01",
                 "type": "Deposit",
                 "reference": "",
-                "web_order_id":"4478410",
+                "status": "Unpaid",
+                "web_order_id": "4478410",
                 "currency": "CHF",
                 "amount": "100.00",
                 "balance": "100.00",
                 "product_type": null,
-                "po_no": ""                
-            }            
+                "po_no": ""
+            }
         ]
     }
 }
