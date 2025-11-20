@@ -49,7 +49,8 @@
     "message": {
         "success": true,
         "message": "human-readable output; can be null in success cases",
-        "myProperty": "myValue"
+        "internal_message": "error message with internal information; not to be shown to the customer.",
+        "my_property": "my_value"
     }
 }
 ```
