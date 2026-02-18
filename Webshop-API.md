@@ -656,7 +656,7 @@ microsynth.microsynth.webshop.get_quotation_details() GET
 ## Get Quote details
 microsynth.microsynth.webshop.get_quotation_detail() GET
 ### Note
-This function is deprecated. Please use `microsynth.microsynth.webshop.` instead
+This function is deprecated. Please use `microsynth.microsynth.webshop.get_quotation_details` instead
 ### Parameters
 ```
 {
