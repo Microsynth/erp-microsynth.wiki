@@ -555,8 +555,108 @@ microsynth.microsynth.webshop.get_contact_quotations() GET
 }
 ```
 
+## Get Quotation details
+microsynth.microsynth.webshop.get_quotation_details() GET
+### Parameters
+```
+{
+	"quotation": "QTN-2600001"
+}
+```
+
+### Response
+```
+{
+	"message": {
+		"success": true,
+		"message": "OK",
+		"internal_message": "OK",
+		"quotation": {
+			"name": "QTN-2600001",
+			"customer": "35535567",
+			"contact": "228195",
+			"shipping_contact": "228195",
+			"shipping_address": "228195",
+			"shipping_address_lines": [
+				"myCompany",
+				"myself",
+				"StreetWithoutName 42",
+				"1234 myTown",
+				"Switzerland"
+			],
+			"billing_contact": "817319",
+			"billing_address": "817319",
+			"billing_address_lines": [
+				"myCompany",
+                "StreetWithoutName 42",
+				"1234 myTown",
+				"Switzerland"
+			],
+			"oligos": [
+				{
+					"name": "myOligo_1",
+					"web_id": "3190119",
+					"status": "Offered",
+					"substance_type": "DNA",
+					"sequence": "TACGGCATCATCAGGCAGCAGGCGCAGCGAGCAG",
+					"scale": "Genomics",
+					"purification": "Desalted",
+					"physical_state": "Dried",
+					"data_sheet": "Standard",
+					"aliquots": "No",
+					"items": [
+						{
+							"item_code": "0010",
+							"item_name": "DNA Nucleotide, Genomics Scale ",
+							"qty": 34
+						}
+					]
+				},
+				{
+					"name": "myOligo_2",
+					"web_id": "3190120",
+					"status": "Offered",
+					"substance_type": "DNA",
+					"sequence": "CCGAGTATGCGGCAGGACGCAGCAGGCAG",
+					"scale": "Genomics",
+					"purification": "Desalted",
+					"physical_state": "Dried",
+					"data_sheet": "Standard",
+					"aliquots": "No",
+					"items": [
+						{
+							"item_code": "0010",
+							"item_name": "DNA Nucleotide, Genomics Scale ",
+							"qty": 29
+						}
+					]
+				},
+			"samples": [],
+			"items": [
+				{
+					"item_code": "0010",
+					"item_name": "DNA Nucleotide, Genomics Scale ",
+					"qty": 63,
+					"rate": 0.11
+				},
+				{
+					"item_code": "1165",
+					"item_name": "Express Courier Service Zone 1 (Next Day, with Tracking)",
+					"qty": 1,
+					"rate": 12
+				}
+			],
+			"currency": "EUR",
+			"net_total": 60.06
+		}
+	}
+}
+```
+
 ## Get Quote details
 microsynth.microsynth.webshop.get_quotation_detail() GET
+### Note
+This function is deprecated. Please use `microsynth.microsynth.webshop.` instead
 ### Parameters
 ```
 {
