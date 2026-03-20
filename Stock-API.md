@@ -4,6 +4,7 @@
 ```
 {
     "company": "Microsynth AG",
+    "user": "firstname.lastname@microsynth.ch",
     "items": [
         {
             "item_code": "P012345",
