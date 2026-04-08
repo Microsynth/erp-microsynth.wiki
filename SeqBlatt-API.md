@@ -1,3 +1,51 @@
+## Get unused EasyRun label ranges
+`microsynth.microsynth.seqblatt.get_unused_easy_run_label_ranges` **GET**
+
+### Parameters
+* None
+
+### Response
+```
+{
+    "message": {
+        "sucess": true,
+        "message": "OK",
+        "internal_message": null,
+        "ranges": [
+            {
+                "contact": "215856",
+                "registered": false,
+                "registered_to": null,
+                "item": "3050",
+                "barcode_start_range": "642601",
+                "barcode_end_range": "642700"
+            },
+            {
+                "contact": "215856",
+                "registered": true,
+                "registered_to": "215856",
+                "item": "3050",
+                "barcode_start_range": "642701",
+                "barcode_end_range": "642800"
+            },
+            {
+                "contact": "215856",
+                "registered": true,
+                "registered_to": "237365",
+                "item": "3050",
+                "barcode_start_range": "642801",
+                "barcode_end_range": "642900"
+            }
+        ]
+    }
+}
+```
+
+### Notes
+* Returns the label ranges of all unused EasyRun labels (item 3050)
+* the contact is the person who ordered the labels
+
+
 ## Get shipping address
 `microsynth.microsynth.seqblatt.get_shipping_addresses` **GET**
 
