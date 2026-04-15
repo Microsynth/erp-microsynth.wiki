@@ -72,6 +72,11 @@
                 "salutation": "Mr.",
                 "title": null,
                 "full_name": "Rolf Suter",
+                "email": "rolf.suter@mail.com",
+                "email_cc": [
+                    "rolf.suter@secondmail.com",
+                    "rolf.suter@thirdmail.com"
+                ],
                 "shipping_address_lines": [
                     "Microsynth AG",
                     "Rolf Suter",
