@@ -4,6 +4,7 @@ Welcome to the erp-microsynth wiki!
 * [[customer_data object]]
 * [[Lab Reporting API]]
 * [[Production API]]
+* [[SeqBlatt API]]
 * [[Webshop API]]
 * [[Webshop Label API]]
 * [[Webshop Credit Account API]]
