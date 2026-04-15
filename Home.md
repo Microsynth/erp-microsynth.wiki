@@ -4,6 +4,7 @@ Welcome to the erp-microsynth wiki!
 * [[customer_data object]]
 * [[Lab Reporting API]]
 * [[Production API]]
+* [[QM API]]
 * [[SeqBlatt API]]
 * [[Stock API]]
 * [[Webshop API]]
