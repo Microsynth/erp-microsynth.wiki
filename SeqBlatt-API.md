@@ -18,7 +18,9 @@
                 "registered_to": null,
                 "item": "3050",
                 "barcode_start_range": "642601",
-                "barcode_end_range": "642700"
+                "barcode_end_range": "642700",
+                "sales_order": "SO-GOE-26007741",
+                "web_order_id": 4722438
             },
             {
                 "contact": "215856",
@@ -26,7 +28,9 @@
                 "registered_to": "215856",
                 "item": "3050",
                 "barcode_start_range": "642701",
-                "barcode_end_range": "642800"
+                "barcode_end_range": "642800",
+                "sales_order": "SO-GOE-26007741",
+                "web_order_id": 4722438
             },
             {
                 "contact": "215856",
@@ -34,7 +38,9 @@
                 "registered_to": "237365",
                 "item": "3050",
                 "barcode_start_range": "642801",
-                "barcode_end_range": "642900"
+                "barcode_end_range": "642900",
+                "sales_order": "SO-GOE-26007741",
+                "web_order_id": 4722438
             }
         ]
     }
@@ -44,7 +50,8 @@
 ### Notes
 * Returns the label ranges of all unused EasyRun labels (item 3050)
 * the contact is the person who ordered the labels
-
+* the `sales_order` and `web_order_id` fiels are intended for backwards compatibility in SeqBlatt. 
+  Once the *.ORD files for label orders are retired, these fields should be removed.
 
 ## Get shipping address
 `microsynth.microsynth.seqblatt.get_shipping_addresses` **GET**
