@@ -593,6 +593,7 @@ microsynth.microsynth.webshop.get_quotation_details() GET
                 "1234 myTown",
                 "Switzerland"
             ],
+            "special_production": true,
             "oligos": [
                 {
                     "name": "myOligo_1",
