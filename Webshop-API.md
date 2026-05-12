@@ -573,6 +573,7 @@ microsynth.microsynth.webshop.get_quotation_details() GET
 		"internal_message": "OK",
 		"quotation": {
 			"name": "QTN-2600001",
+                        "company": "Microsynth Seqlab GmbH",
 			"customer": "35535567",
 			"contact": "228195",
 			"shipping_contact": "228195",
