@@ -573,41 +573,81 @@ microsynth.microsynth.webshop.get_quotation_details() GET
 		"internal_message": "OK",
 		"quotation": {
 			"name": "QTN-2600001",
-			"company": "Microsynth Seqlab GmbH",
-			"customer": "840809",
-			"contact": "251690",
-			"shipping_contact": "251690",
-			"shipping_address": "251690",
+			"customer": "35535567",
+			"contact": "228195",
+			"shipping_contact": "228195",
+			"shipping_address": "228195",
 			"shipping_address_lines": [
-				"The German University in Cairo",
-				"GIU Berlin",
-				"Dr.",
-				"Manar Mansour",
-				"Microbiology & Immunology",
-				"Borsigturm 162",
-				"13507 Berlin",
-				"Germany"
+				"myCompany",
+				"myself",
+				"StreetWithoutName 42",
+				"1234 myTown",
+				"Switzerland"
 			],
-			"billing_contact": "840809",
-			"billing_address": "840809",
+			"billing_contact": "817319",
+			"billing_address": "817319",
 			"billing_address_lines": [
-				"The German University in Cairo",
-				"helmholtzstr 22",
-				"89081 Ulm",
-				"Germany"
+				"myCompany",
+                "StreetWithoutName 42",
+				"1234 myTown",
+				"Switzerland"
 			],
-			"oligos": [],
+			"oligos": [
+				{
+					"name": "myOligo_1",
+					"web_id": "3190119",
+					"status": "Offered",
+					"substance_type": "DNA",
+					"sequence": "TACGGCATCATCAGGCAGCAGGCGCAGCGAGCAG",
+					"scale": "Genomics",
+					"purification": "Desalted",
+					"physical_state": "Dried",
+					"data_sheet": "Standard",
+					"aliquots": "No",
+					"items": [
+						{
+							"item_code": "0010",
+							"item_name": "DNA Nucleotide, Genomics Scale ",
+							"qty": 34
+						}
+					]
+				},
+				{
+					"name": "myOligo_2",
+					"web_id": "3190120",
+					"status": "Offered",
+					"substance_type": "DNA",
+					"sequence": "CCGAGTATGCGGCAGGACGCAGCAGGCAG",
+					"scale": "Genomics",
+					"purification": "Desalted",
+					"physical_state": "Dried",
+					"data_sheet": "Standard",
+					"aliquots": "No",
+					"items": [
+						{
+							"item_code": "0010",
+							"item_name": "DNA Nucleotide, Genomics Scale ",
+							"qty": 29
+						}
+					]
+				},
 			"samples": [],
 			"items": [
 				{
-					"item_code": "3000",
-					"item_name": "Economy Run Labels",
-					"qty": 50,
-					"rate": 3.9
+					"item_code": "0010",
+					"item_name": "DNA Nucleotide, Genomics Scale ",
+					"qty": 63,
+					"rate": 0.11
+				},
+				{
+					"item_code": "1165",
+					"item_name": "Express Courier Service Zone 1 (Next Day, with Tracking)",
+					"qty": 1,
+					"rate": 12
 				}
 			],
 			"currency": "EUR",
-			"net_total": 195
+			"net_total": 60.06
 		}
 	}
 }
