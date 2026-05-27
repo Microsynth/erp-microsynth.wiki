@@ -1,5 +1,5 @@
 ## Fetch Nonconformities
-/api/method/microsynth.qms.doctype.qm_nonconformity.qm_nonconformity.fetch_nonconformities() GET
+/api/method/microsynth.qms.api.nonconformity.fetch_nonconformities() GET
 
 ### Parameters
 ```
