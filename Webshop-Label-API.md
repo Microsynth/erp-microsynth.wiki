@@ -1,5 +1,5 @@
 ## Get unused labels
-`microsynth.microsynth.webshop.get_unused_labels` **GET**
+`microsynth.microsynth.api.webshop.label.get_unused_labels` **GET**
 ### Parameters
 ```
 {
@@ -49,7 +49,7 @@
 * might require an index on Sequencing Label.contact to improve performance
 
 ## Get Label Status
-`microsynth.microsynth.webshop.get_label_status` **GET**
+`microsynth.microsynth.api.webshop.label.get_label_status` **GET**
 ### Parameters
 ```
 {
@@ -149,7 +149,7 @@
     * return `{'success': False, 'messages': [{'query': None, 'label': None, 'message': err}]}`
 
 ## Get label ranges
-`microsynth.microsynth.webshop.get_label_ranges` **GET**
+`microsynth.microsynth.api.webshop.label.get_label_ranges` **GET**
 
 ### Parameters
 * None
@@ -196,7 +196,7 @@
 
 
 ## Get registered label ranges
-`microsynth.microsynth.webshop.get_registered_label_ranges` **GET**
+`microsynth.microsynth.api.webshop.label.get_registered_label_ranges` **GET**
 ### Parameters
 ```
 {
@@ -233,7 +233,7 @@
 
 
 ## Register labels
-`microsynth.microsynth.webshop.register_labels` **POST**
+`microsynth.microsynth.api.webshop.label.register_labels` **POST**
 ### Parameters
 ```
 {
@@ -288,7 +288,7 @@
 * If a label was registered in the webshop, the information is not transfered to the ERP. Requires data migration of the registration.
 
 ## Unregister labels
-`microsynth.microsynth.webshop.unregister_labels` **POST**
+`microsynth.microsynth.api.webshop.label.unregister_labels` **POST**
 (only valid if `Sequencing Label.registered_to` matches with the specified webshop user/registered_to of the request)
 ### Parameters
 ```
@@ -318,7 +318,7 @@
 * Check that the Sequencing Labels are actually registered to the given contact
 
 ## Set label status submitted
-`microsynth.microsynth.webshop.set_label_submitted` **POST**
+`microsynth.microsynth.api.webshop.label.set_label_submitted` **POST**
 (only valid for status `unused` &rarr; `submitted`)
 
 ### Parameters
@@ -374,7 +374,7 @@
 * Write returned labels including their messages to logfile if `success: False`
 
 ## Set label status unused
-`microsynth.microsynth.webshop.set_label_unused` **POST**
+`microsynth.microsynth.api.webshop.label.set_label_unused` **POST**
 (only valid for status `submitted` &rarr; `unused`)
 ### Parameters
 ```
