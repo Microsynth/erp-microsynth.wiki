@@ -1,5 +1,5 @@
 ## Get credit accounts
-`microsynth.microsynth.webshop.get_credit_accounts`     **GET**
+`microsynth.microsynth.api.webshop.credit_account.get_credit_accounts`     **GET**
 ### Parameters
 ```
 {
@@ -70,7 +70,7 @@
 * check in webshop.place_order if the contact that places the order belongs to the customer of the credit account
 
 ## Create credit account
-`microsynth.microsynth.webshop.create_credit_account`     **POST**
+`microsynth.microsynth.api.webshop.credit_account.create_credit_account`     **POST**
 
 ### Parameters
 ```
@@ -112,7 +112,7 @@
 
 
 ## Update credit account
-`microsynth.microsynth.webshop.update_credit_account`     **POST**
+`microsynth.microsynth.api.webshop.credit_account.update_credit_account`     **POST**
 
 ### Parameters
 ```
@@ -157,7 +157,7 @@
 
 
 ## Disable credit account
-`microsynth.microsynth.webshop.disable_credit_account`     **POST**
+`microsynth.microsynth.api.webshop.credit_account.disable_credit_account`     **POST**
 
 ### Parameters
 ```
@@ -195,7 +195,7 @@
 * ERP: Validate that the balance is 0.00
 
 ## Get transactions
-`microsynth.microsynth.webshop.get_transactions`        **GET**
+`microsynth.microsynth.api.webshop.credit_account.get_transactions`        **GET**
 
 ### Parameters
 ```
@@ -281,7 +281,7 @@
     * Webshop: sort descending
 
 ## Download balance sheet PDF
-`microsynth.microsynth.webshop.get_balance_sheet_pdf`        **GET**
+`microsynth.microsynth.api.webshop.credit_account.get_balance_sheet_pdf`        **GET**
 
 ### Request
 ```
