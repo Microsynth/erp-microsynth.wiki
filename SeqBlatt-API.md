@@ -1,5 +1,5 @@
 ## Get unused EasyRun label ranges
-`microsynth.microsynth.seqblatt.get_unused_easy_run_label_ranges` **GET**
+`microsynth.microsynth.api.seqblatt.get_unused_easy_run_label_ranges` **GET**
 
 ### Parameters
 * None
@@ -54,7 +54,7 @@
   Once the *.ORD files for label orders are retired, these fields should be removed.
 
 ## Get shipping address
-`microsynth.microsynth.seqblatt.get_shipping_addresses` **GET**
+`microsynth.microsynth.api.seqblatt.get_shipping_addresses` **GET**
 
 ### Parameters
 ```
