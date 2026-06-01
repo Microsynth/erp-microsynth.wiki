@@ -1,5 +1,5 @@
 ## Issue Material
-`microsynth.microsynth.stock.issue_material`               **POST**
+`microsynth.microsynth.api.stock.issue_material`               **POST**
 ### Request
 ```
 {
