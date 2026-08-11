@@ -64,7 +64,6 @@
 ```
 
 ### Response
-{
 ```
 {
     "message": {
@@ -101,3 +100,41 @@
 ### Note
 * Accepts a list of webshop accounts (person IDs)
 * Looks up the Webshop Address and return the default shipping address
+
+## Fetch labels by barcodes
+`microsynth.microsynth.api.seqblatt.fetch_labels` **GET**
+
+### Parameters
+```
+{
+    "barcodes": [ "10123", "MY00043" ]
+}
+```
+
+### Response
+```
+{
+    "message": {
+        "success": true,
+        "message": "OK",
+        "labels": [
+            {
+                "item": "3100",
+                "barcode": "10123",
+                "status": "unused",
+                "registered": false,
+                "contact": null,
+                "registered_to": null
+            },
+            {
+                "item": "6030",
+                "barcode": "MY00043",
+                "status": "unused",
+                "registered": true,
+                "contact": "215856",
+                "registered_to": "237365"
+            }
+        ]
+    }
+}
+```
