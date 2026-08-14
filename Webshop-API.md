@@ -709,6 +709,7 @@ microsynth.microsynth.webshop.get_item_prices() GET
 ### Parameters
 ```
 {
+    "webshop_account": "215856",
     "content": {
         "customer": "K-1234",
         "items": [
