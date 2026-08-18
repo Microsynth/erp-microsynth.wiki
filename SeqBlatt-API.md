@@ -73,11 +73,21 @@
         "account_addresses": [
             {
                 "webshop_account": "215856",
+                "customer_name": "Microsynth AG",
                 "first_name": "Rolf",
                 "last_name": "Suter",
                 "salutation": "Mr.",
-                "title": null,
+                "title": "",
                 "full_name": "Rolf Suter",
+                "institute": "Test Institute",
+                "department": "IT Applications",
+                "room": "My office :-P",
+                "address_line1": "Schützenstrasse 15",
+                "address_line2": "",
+                "city": "Balgach",
+                "pincode": "9436",
+                "city_pincode_line": "9436 Balgach",
+                "country": "Switzerland",
                 "email": "rolf.suter@mail.com",
                 "email_cc": [
                     "rolf.suter@secondmail.com",
@@ -85,8 +95,10 @@
                 ],
                 "shipping_address_lines": [
                     "Microsynth AG",
+                    "Test Institute",
                     "Rolf Suter",
                     "IT Applications",
+                    "My office :-P",
                     "Schützenstrasse 15",
                     "9436 Balgach",
                     "Switzerland"
