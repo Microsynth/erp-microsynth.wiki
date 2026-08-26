@@ -18,15 +18,17 @@
         "samples": [
             {
                 "name": "SAMPLE192342",
-                "sample_name": "myWebshopSampleName",
-                "sequencing_label_id": "8587806",
-                "web_id": "16976474"
+                "sample_name": "B8166-WI",
+                "sequencing_label_id": "SL004426735",
+                "label_barcode": "95226098",
+                "web_id": "16831396"
             },
             {
                 "name": "SAMPLE192343",
-                "sample_name": "myWebshopSampleName",
-                "sequencing_label_id": "8587807",
-                "web_id": "16976475"
+                "sample_name": "B8158-WAoligo",
+                "sequencing_label_id": "SL004426736",
+                "label_barcode": "95226099",
+                "web_id": "16831397"
             }
         ]
     }
