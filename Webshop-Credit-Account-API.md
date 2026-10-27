@@ -307,7 +307,7 @@
 
 ## Create a Sales Invoice to fill up a credit account
 
-`create_deposit_invoice`                **POST**
+`microsynth.microsynth.api.webshop.credit_account.create_deposit_invoice`                **POST**
 
 ### Request
 ```
@@ -318,7 +318,8 @@
     "currency": "CHF",
     "description": "Cloning Primers",
     "company": "Microsynth AG",
-    "customer": "801234"
+    "customer": "801234",
+    "customer_order_number": "123456789"
 }
 ```
 
