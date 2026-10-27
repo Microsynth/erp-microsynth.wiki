@@ -79,7 +79,7 @@
     "name": "MyOligoCreditAccount",
     "description": "for standard oligos",
     "company": "Microsynth AG",
-    "product_types": ["Oligo"],
+    "product_types": ["Oligos"]
 }
 ```
 
