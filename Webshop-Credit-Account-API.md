@@ -28,7 +28,7 @@
                 "forecast_balance": "92.50",
                 "currency": "CHF",
                 "product_types": [
-                    "Oligo"
+                    "Oligos"
                 ],
                 "product_types_locked": true
             },
@@ -100,7 +100,7 @@
             "forecast_balance": "0.00",
             "currency": "CHF",
             "product_types": [
-                "Oligo"
+                "Oligos"
             ]
         }
     }
@@ -121,7 +121,7 @@
         "account_id": "Account-000003",
         "name": "MyChangedName",
         "description": "some changed description",
-        "product_types": ["Oligo"]
+        "product_types": ["Oligos"]
     }
 }
 ```
@@ -143,7 +143,7 @@
             "forecast_balance": "0.00",
             "currency": "CHF",
             "product_types": [
-                "Oligo"
+                "Oligos"
             ]
         }
     }
@@ -183,7 +183,7 @@
             "forecast_balance": "0.00",
             "currency": "CHF",
             "product_types": [
-                "Oligo"
+                "Oligos"
             ]
         }
     }
@@ -221,7 +221,7 @@
             "forecast_balance": "0.00",
             "currency": "CHF",
             "product_types": [
-                "Oligo"
+                "Oligos"
             ]
         },
         "transactions": [
@@ -235,7 +235,7 @@
                 "currency": "CHF",
                 "amount": "-10.00",
                 "balance": "100.00",
-                "product_type": "Oligo",
+                "product_type": "Oligos",
                 "po_no": ""
             },
             {
@@ -248,7 +248,7 @@
                 "currency": "CHF",
                 "amount": "-10.00",
                 "balance": "90.00",
-                "product_type": "Oligo",
+                "product_type": "Oligos",
                 "po_no": ""
             },
             {
